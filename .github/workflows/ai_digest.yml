@@ -1,0 +1,96 @@
+name: AI Digest
+
+on:
+  schedule:
+    # La fiecare 6 ore (minutul 23 evită orele de vârf ale GitHub). Ora este UTC.
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: 'Ignoră cache-ul HTTP (ETag) și reia toate sursele'
+        type: boolean
+        default: false
+      send_email:
+        description: 'Trimite emailul acum'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # doar pentru snapshot-ul zilnic al stării
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v5
+
+      - name: Restore engine state (ETag cache, notified, last email)
+        uses: actions/cache@v4
+        with:
+          path: ai_engine_cache.json
+          key: ai-engine-state-${{ github.run_id }}
+          restore-keys: |
+            ai-engine-state-
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run AI Digest
+        env:
+          FORCE_REFRESH: ${{ inputs.force_refresh }}
+          FORCE_EMAIL: ${{ inputs.send_email }}
+          SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}   # opțional; fără el, notificările push sunt dezactivate
+        run: python ai_digest.py
+
+      - name: Daily state snapshot (keeps the repo active)
+        run: |
+          last=$(git log -1 --format=%ct)
+          now=$(date +%s)
+          if [ $((now - last)) -gt 72000 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add ai_engine_cache.json
+            git diff --staged --quiet || (git commit -m "chore: daily state snapshot [skip ci]" && git push) || echo "snapshot push skipped"
+          fi
+
+      - name: Prepare site (index.html + out/digest_latest.*)
+        run: |
+          mkdir -p _site
+          cp index.html _site/index.html
+          mkdir -p _site/out
+          cp out/digest_latest.json out/digest_latest.md _site/out/
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,326 @@
+AI DIGEST - SURSELE CONFIGURATE (actualizat 19 dec. 2026)
+============================================================
+
+A. AI / GEMINI / PRESĂ / ROMÂNIA (ai_sources.py) - 127 surse
+------------------------------------------------------------
+Claude Code - Release-uri | prio 100 | OK | 10 intrări, ultima acum 0.7 zile
+    https://github.com/anthropics/claude-code/releases.atom
+Claude Agent SDK Python - Release-uri | prio 85 | OK | 10 intrări, ultima acum 0.6 zile
+    https://github.com/anthropics/claude-agent-sdk-python/releases.atom
+Claude Agent SDK TypeScript - Release-uri | prio 85 | OK | 10 intrări, ultima acum 0.7 zile
+    https://github.com/anthropics/claude-agent-sdk-typescript/releases.atom
+Claude Code Action - Release-uri | prio 75 | OK | 10 intrări, ultima acum 7.4 zile
+    https://github.com/anthropics/claude-code-action/releases.atom
+Anthropic SDK Python - Release-uri | prio 70 | OK | 10 intrări, ultima acum 0.8 zile
+    https://github.com/anthropics/anthropic-sdk-python/releases.atom
+Anthropic SDK TypeScript - Release-uri | prio 70 | OK | 10 intrări, ultima acum 0.8 zile
+    https://github.com/anthropics/anthropic-sdk-typescript/releases.atom
+MCP Specification - Release-uri | prio 80 | OK | 9 intrări, ultima acum 143.8 zile
+    https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom
+MCP Python SDK - Release-uri | prio 70 | OK | 10 intrări, ultima acum 0.6 zile
+    https://github.com/modelcontextprotocol/python-sdk/releases.atom
+MCP TypeScript SDK - Release-uri | prio 70 | OK | 10 intrări, ultima acum 1.7 zile
+    https://github.com/modelcontextprotocol/typescript-sdk/releases.atom
+MCP Servers - Release-uri | prio 65 | OK | 10 intrări, ultima acum 1.2 zile
+    https://github.com/modelcontextprotocol/servers/releases.atom
+Claude Blog | prio 100 | OK | 50 intrări, ultima acum 0.8 zile
+    https://claude.com/blog/rss.xml
+Anthropic News | prio 96 | OK | 298 intrări, ultima acum 1.5 zile
+    https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml
+Anthropic Engineering | prio 95 | OK | 30 intrări, ultima acum 24.5 zile
+    https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml
+Anthropic Research | prio 85 | OK | 216 intrări, ultima acum 2.5 zile
+    https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
+Anthropic - YouTube | prio 80 | OK | 15 intrări, ultima acum 1.8 zile
+    https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA
+Claude / Anthropic - presă (Google News) | prio 40 | OK | 101 intrări, ultima acum 0.0 zile | Google News
+    https://news.google.com/rss/search?q=Anthropic+Claude&hl=en&gl=US&ceid=US:en
+Claude Status | prio 75 | OK | 25 intrări, ultima acum 0.9 zile
+    https://status.claude.com/history.atom
+DEV - Claude Code | prio 60 | OK | 12 intrări, ultima acum 0.1 zile
+    https://dev.to/feed/tag/claudecode
+DEV - Anthropic | prio 58 | OK | 12 intrări, ultima acum 0.1 zile
+    https://dev.to/feed/tag/anthropic
+DEV - MCP | prio 55 | OK | 12 intrări, ultima acum 0.0 zile
+    https://dev.to/feed/tag/mcp
+Simon Willison | prio 90 | OK | 30 intrări, ultima acum 0.6 zile
+    https://simonwillison.net/atom/everything/
+Armin Ronacher | prio 85 | OK | 10 intrări, ultima acum 6.5 zile | filtru:True
+    https://lucumr.pocoo.org/feed.atom
+Harper Reed | prio 80 | OK | 20 intrări, ultima acum 87.8 zile | filtru:True
+    https://harper.blog/index.xml
+Thorsten Ball | prio 75 | OK | 20 intrări, ultima acum 27.8 zile | filtru:True
+    https://registerspill.thorstenball.com/feed
+Hamel Husain | prio 75 | OK | 20 intrări, ultima acum 2.2 zile
+    https://hamel.dev/index.xml
+Eugene Yan | prio 65 | OK | 216 intrări, ultima acum 7.5 zile | filtru:True
+    https://eugeneyan.com/rss/
+Addy Osmani | prio 75 | OK | 20 intrări, ultima acum 66.1 zile | filtru:True
+    https://addyo.substack.com/feed
+Martin Fowler | prio 75 | OK | 30 intrări, ultima acum 1.9 zile | filtru:True
+    https://martinfowler.com/feed.atom
+Kent Beck | prio 65 | OK | 20 intrări, ultima acum 1.9 zile | filtru:True
+    https://tidyfirst.substack.com/feed
+Vicki Boykis | prio 60 | OK | 20 intrări, ultima acum 51.5 zile | filtru:True
+    https://vickiboykis.com/index.xml
+Andrej Karpathy | prio 90 | OK | 10 intrări, ultima acum 48.8 zile
+    https://karpathy.bearblog.dev/feed/
+Sebastian Raschka | prio 85 | OK | 20 intrări, ultima acum 7.0 zile
+    https://magazine.sebastianraschka.com/feed
+The Pragmatic Engineer | prio 70 | OK | 15 intrări, ultima acum 1.8 zile | filtru:True
+    https://blog.pragmaticengineer.com/rss/
+swyx | prio 70 | OK | 433 intrări, ultima acum 12.7 zile | filtru:True
+    https://www.swyx.io/rss.xml
+One Useful Thing (Ethan Mollick) | prio 80 | OK | 20 intrări, ultima acum 18.6 zile
+    https://www.oneusefulthing.org/feed
+Latent Space | prio 80 | OK | 20 intrări, ultima acum 0.3 zile
+    https://www.latent.space/feed
+Interconnects (Nathan Lambert) | prio 80 | OK | 20 intrări, ultima acum 4.0 zile
+    https://www.interconnects.ai/feed
+Import AI | prio 75 | OK | 20 intrări, ultima acum 12.0 zile
+    https://importai.substack.com/feed
+Zvi Mowshowitz | prio 70 | OK | 20 intrări, ultima acum 0.6 zile
+    https://thezvi.substack.com/feed
+Understanding AI | prio 75 | OK | 20 intrări, ultima acum 0.8 zile
+    https://www.understandingai.org/feed
+Exponential View | prio 65 | OK | 20 intrări, ultima acum 0.1 zile | filtru:True
+    https://www.exponentialview.co/feed
+AI Snake Oil | prio 70 | OK | 20 intrări, ultima acum 25.7 zile
+    https://www.aisnakeoil.com/feed
+Gary Marcus | prio 55 | OK | 20 intrări, ultima acum 11.3 zile
+    https://garymarcus.substack.com/feed
+Dwarkesh Podcast | prio 70 | OK | 20 intrări, ultima acum 16.7 zile
+    https://www.dwarkesh.com/feed
+TLDR AI | prio 70 | OK | 20 intrări, ultima acum 1.5 zile
+    https://tldr.tech/api/rss/ai
+Last Week in AI | prio 65 | OK | 20 intrări, ultima acum 18.1 zile
+    https://lastweekin.ai/feed
+Ben's Bites | prio 65 | OK | 20 intrări, ultima acum 3.9 zile
+    https://www.bensbites.com/feed
+LessWrong (curated) | prio 55 | OK | 10 intrări, ultima acum 2.3 zile
+    https://www.lesswrong.com/feed.xml?view=curated-rss
+OpenAI | prio 88 | OK | 1481 intrări, ultima acum 1.1 zile
+    https://openai.com/news/rss.xml
+Google AI Blog | prio 80 | OK | 20 intrări, ultima acum 0.9 zile
+    https://blog.google/technology/ai/rss/
+Google Research | prio 78 | OK | 100 intrări, ultima acum 0.6 zile
+    https://research.google/blog/rss/
+Google Developers | prio 65 | OK | 20 intrări, fără date în feed | filtru:True
+    https://developers.googleblog.com/feeds/posts/default
+Microsoft Research | prio 70 | OK | 10 intrări, ultima acum 4.8 zile
+    https://www.microsoft.com/en-us/research/feed/
+Apple Machine Learning Research | prio 65 | OK | 10 intrări, ultima acum 1.5 zile
+    https://machinelearning.apple.com/rss.xml
+Meta Engineering | prio 60 | OK | 9 intrări, ultima acum 2.5 zile | filtru:True
+    https://engineering.fb.com/feed/
+Allen Institute for AI | prio 65 | OK | 25 intrări, ultima acum 2.2 zile
+    https://allenai.org/rss.xml
+BAIR (Berkeley) | prio 60 | OK | 10 intrări, ultima acum 5.2 zile
+    https://bair.berkeley.edu/blog/feed.xml
+Hugging Face | prio 82 | OK | 100 intrări, ultima acum 1.3 zile
+    https://huggingface.co/blog/feed.xml
+Mistral AI | prio 70 | OK | 100 intrări, ultima acum 2.0 zile
+    https://mistral.ai/rss.xml
+Nature - Machine Learning | prio 60 | OK | 30 intrări, ultima acum 1.5 zile
+    https://www.nature.com/subjects/machine-learning.rss
+AWS Machine Learning Blog | prio 65 | OK | 20 intrări, ultima acum 0.7 zile
+    https://aws.amazon.com/blogs/machine-learning/feed/
+Databricks | prio 55 | OK | 10 intrări, ultima acum 0.9 zile | filtru:True
+    https://www.databricks.com/feed
+NVIDIA Developer | prio 55 | OK | 100 intrări, ultima acum 0.8 zile | filtru:True
+    https://developer.nvidia.com/blog/feed/
+Together AI | prio 60 | OK | 100 intrări, ultima acum 1.5 zile
+    https://www.together.ai/blog/rss.xml
+Replicate | prio 55 | OK | 125 intrări, ultima acum 46.5 zile
+    https://replicate.com/blog/rss
+Weights & Biases | prio 55 | OK | 50 intrări, ultima acum 43.8 zile
+    https://wandb.ai/fully-connected/rss.xml
+Pinecone | prio 50 | OK | 404 intrări, ultima acum 1.8 zile | filtru:True
+    https://www.pinecone.io/blog/rss.xml
+Cloudflare - AI | prio 65 | OK | 20 intrări, ultima acum 3.0 zile
+    https://blog.cloudflare.com/tag/ai/rss/
+Vercel | prio 60 | OK | 100 intrări, ultima acum 0.6 zile | filtru:True
+    https://vercel.com/atom
+Docker | prio 55 | OK | 10 intrări, ultima acum 0.8 zile | filtru:True
+    https://www.docker.com/blog/feed/
+Cursor - Changelog | prio 75 | OK | 50 intrări, ultima acum 12.5 zile
+    https://cursor.com/changelog/rss.xml
+GitHub Blog - AI & ML | prio 75 | OK | 10 intrări, ultima acum 0.9 zile
+    https://github.blog/ai-and-ml/feed/
+GitHub Changelog | prio 60 | OK | 10 intrări, ultima acum 0.7 zile | filtru:True
+    https://github.blog/changelog/feed/
+JetBrains - AI | prio 65 | OK | 12 intrări, ultima acum 9.1 zile
+    https://blog.jetbrains.com/ai/feed/
+Zed | prio 65 | OK | 146 intrări, ultima acum 2.5 zile | filtru:True
+    https://zed.dev/blog.rss
+Sourcegraph | prio 60 | OK | 30 intrări, ultima acum 1.5 zile | filtru:True
+    https://sourcegraph.com/blog/rss.xml
+Replit | prio 55 | OK | 388 intrări, ultima acum 1.9 zile | filtru:True
+    https://blog.replit.com/feed.xml
+Ollama | prio 65 | OK | 64 intrări, ultima acum 33.5 zile
+    https://ollama.com/blog/rss.xml
+OpenAI Codex CLI - Release-uri | prio 80 | OK | 10 intrări, ultima acum 0.2 zile
+    https://github.com/openai/codex/releases.atom
+Gemini CLI - Release-uri | prio 75 | OK | 10 intrări, ultima acum 1.5 zile
+    https://github.com/google-gemini/gemini-cli/releases.atom
+OpenAI Agents SDK - Release-uri | prio 65 | OK | 10 intrări, ultima acum 0.8 zile
+    https://github.com/openai/openai-agents-python/releases.atom
+OpenAI Python SDK - Release-uri | prio 55 | OK | 10 intrări, ultima acum 0.6 zile
+    https://github.com/openai/openai-python/releases.atom
+LangChain - Release-uri | prio 55 | OK | 10 intrări, ultima acum 0.9 zile
+    https://github.com/langchain-ai/langchain/releases.atom
+LangGraph - Release-uri | prio 55 | OK | 10 intrări, ultima acum 0.9 zile
+    https://github.com/langchain-ai/langgraph/releases.atom
+Cline - Release-uri | prio 60 | OK | 10 intrări, ultima acum 2.7 zile
+    https://github.com/cline/cline/releases.atom
+Ollama - Release-uri | prio 60 | OK | 10 intrări, ultima acum 0.2 zile
+    https://github.com/ollama/ollama/releases.atom
+llama.cpp - Release-uri | prio 55 | OK | 10 intrări, ultima acum 0.0 zile
+    https://github.com/ggml-org/llama.cpp/releases.atom
+vLLM - Release-uri | prio 50 | OK | 10 intrări, ultima acum 1.0 zile
+    https://github.com/vllm-project/vllm/releases.atom
+Transformers - Release-uri | prio 55 | OK | 10 intrări, ultima acum 7.9 zile
+    https://github.com/huggingface/transformers/releases.atom
+Google DeepMind Blog | prio 85 | OK | 100 intrări, ultima acum 2.7 zile
+    https://deepmind.google/blog/rss.xml
+Google - Gemini (blog) | prio 82 | OK | 20 intrări, ultima acum 0.9 zile
+    https://blog.google/products/gemini/rss/
+Google - AI Studio & dezvoltatori | prio 72 | OK | 20 intrări, ultima acum 1.8 zile
+    https://blog.google/innovation-and-ai/technology/developers-tools/rss/
+Gemini API Python SDK (python-genai) - Release-uri | prio 70 | OK | 10 intrări, ultima acum 0.8 zile
+    https://github.com/googleapis/python-genai/releases.atom
+Gemini API JS SDK (js-genai) - Release-uri | prio 65 | OK | 10 intrări, ultima acum 0.8 zile
+    https://github.com/googleapis/js-genai/releases.atom
+Google ADK Python - Release-uri | prio 60 | OK | 10 intrări, ultima acum 1.5 zile
+    https://github.com/google/adk-python/releases.atom
+Gemini / AI Studio / Vertex - presă (Google News) | prio 40 | OK | 100 intrări, ultima acum 0.0 zile | Google News
+    https://news.google.com/rss/search?q=Gemini+OR+%22Google+AI+Studio%22+OR+%22Vertex+AI%22&hl=en&gl=US&ceid=US:en
+Techmeme | prio 70 | OK | 15 intrări, ultima acum 0.1 zile | filtru:True
+    https://www.techmeme.com/feed.xml
+Guardian - AI | prio 62 | OK | 20 intrări, ultima acum 0.0 zile
+    https://www.theguardian.com/technology/artificialintelligenceai/rss
+Financial Times - AI | prio 62 | OK | 25 intrări, ultima acum 0.3 zile
+    https://www.ft.com/artificial-intelligence?format=rss
+SCMP - Tech (China) | prio 50 | OK | 50 intrări, ultima acum 0.5 zile | filtru:True
+    https://www.scmp.com/rss/36/feed
+Epoch AI | prio 60 | OK | 50 intrări, ultima acum 1.5 zile
+    https://epoch.ai/atom.xml
+Platformer | prio 55 | OK | 15 intrări, ultima acum 1.5 zile | filtru:True
+    https://www.platformer.news/rss/
+Politico Europe - Tech | prio 55 | OK | 31 intrări, ultima acum 0.8 zile | filtru:True
+    https://www.politico.eu/section/technology/feed/
+EU AI Act Newsletter | prio 65 | OK | 20 intrări, ultima acum 11.2 zile
+    https://artificialintelligenceact.substack.com/feed
+Comisia Europeană - strategie digitală | prio 65 | OK | 10 intrări, ultima acum 3.0 zile | filtru:True
+    https://digital-strategy.ec.europa.eu/en/rss.xml
+Digi24 - Sci-Tech | prio 55 | OK | 30 intrări, ultima acum 0.1 zile | filtru:ai_ro
+    https://www.digi24.ro/rss/stiri/sci-tech
+Start-up.ro | prio 55 | OK | 20 intrări, ultima acum 0.3 zile | filtru:ai_ro
+    https://start-up.ro/feed/
+HotNews | prio 50 | OK | 20 intrări, ultima acum 0.0 zile | filtru:ai_ro
+    https://www.hotnews.ro/rss
+G4Media | prio 50 | OK | 30 intrări, ultima acum 0.0 zile | filtru:ai_ro
+    https://www.g4media.ro/feed
+Mediafax | prio 45 | OK | 30 intrări, ultima acum 0.0 zile | filtru:ai_ro
+    https://www.mediafax.ro/rss/
+Gadget.ro | prio 45 | OK | 10 intrări, ultima acum 0.0 zile | filtru:ai_ro
+    https://www.gadget.ro/feed/
+Inteligență artificială în România (Google News) | prio 40 | OK | 103 intrări, ultima acum 0.0 zile | Google News, filtru:ai_ro
+    https://news.google.com/rss/search?q=inteligen%C8%9B%C4%83+artificial%C4%83&hl=ro&gl=RO&ceid=RO:ro
+TechCrunch - AI | prio 65 | OK | 20 intrări, ultima acum 0.5 zile
+    https://techcrunch.com/category/artificial-intelligence/feed/
+The Verge - AI | prio 60 | OK | 10 intrări, ultima acum 0.6 zile
+    https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+Ars Technica - AI | prio 68 | OK | 20 intrări, ultima acum 0.6 zile
+    https://arstechnica.com/ai/feed/
+WIRED - AI | prio 62 | OK | 10 intrări, ultima acum 0.1 zile
+    https://www.wired.com/feed/tag/ai/latest/rss
+MIT Technology Review - AI | prio 62 | OK | 10 intrări, ultima acum 2.1 zile
+    https://www.technologyreview.com/topic/artificial-intelligence/feed
+IEEE Spectrum - AI | prio 60 | OK | 30 intrări, ultima acum 2.0 zile
+    https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+ZDNET - AI | prio 55 | OK | 25 intrări, ultima acum 0.7 zile
+    https://www.zdnet.com/topic/artificial-intelligence/rss.xml
+The Decoder | prio 65 | OK | 10 intrări, ultima acum 0.0 zile
+    https://the-decoder.com/feed/
+MarkTechPost | prio 50 | OK | 10 intrări, ultima acum 0.1 zile
+    https://www.marktechpost.com/feed/
+KDnuggets | prio 45 | OK | 10 intrări, ultima acum 0.9 zile
+    https://www.kdnuggets.com/feed
+Towards Data Science | prio 45 | OK | 20 intrări, ultima acum 1.0 zile | filtru:True
+    https://towardsdatascience.com/feed
+Hacker News (prima pagină) | prio 70 | OK | 30 intrări, ultima acum 0.2 zile | filtru:True
+    https://news.ycombinator.com/rss
+Lobsters - AI | prio 60 | OK | 25 intrări, ultima acum 0.4 zile
+    https://lobste.rs/t/ai.rss
+DEV - AI | prio 45 | OK | 12 intrări, ultima acum 0.0 zile
+    https://dev.to/feed/tag/ai
+DEV - LLM | prio 45 | OK | 12 intrări, ultima acum 0.0 zile
+    https://dev.to/feed/tag/llm
+
+B. BREȘE ȘI SECURITATE (breach_sources.py) - 32 surse
+------------------------------------------------------------
+Ransomware.live - victime revendicate | prio 70 | OK | 200 intrări, ultima acum 0.0 zile
+    https://www.ransomware.live/rss.xml
+Ransomnews | prio 85 | OK | 10 intrări, ultima acum 0.0 zile
+    https://ransomnews.com/feed
+Have I Been Pwned - breșe noi | prio 90 | OK | 20 intrări, ultima acum 6.9 zile
+    https://feeds.feedburner.com/HaveIBeenPwnedLatestBreaches
+DataBreaches.net | prio 80 | OK | 10 intrări, ultima acum 0.9 zile
+    https://databreaches.net/feed/
+The Record - breșe | prio 75 | OK | 5 intrări, ultima acum 0.8 zile | filtru:breach
+    https://therecord.media/feed
+DNSC - alerte (România) | prio 95 | OK | 10 intrări, ultima acum 1.0 zile
+    https://dnsc.ro/feed
+EDPB - protecția datelor (UE) | prio 70 | OK | 10 intrări, ultima acum 1.0 zile | filtru:breach
+    https://www.edpb.europa.eu/feed/news_en
+Atacuri cibernetice în România (Google News) | prio 45 | OK | 100 intrări, ultima acum 0.1 zile | Google News, filtru:breach
+    https://news.google.com/rss/search?q=atac+cibernetic+OR+scurgere+de+date+OR+ransomware&hl=ro&gl=RO&ceid=RO:ro
+ANSPDCP / GDPR România (Google News) | prio 50 | OK | 100 intrări, ultima acum 24.2 zile | Google News
+    https://news.google.com/rss/search?q=ANSPDCP+OR+%22Autoritatea+de+Protec%C8%9Bie+a+Datelor%22&hl=ro&gl=RO&ceid=RO:ro
+Breșe în Europa (Google News) | prio 45 | OK | 100 intrări, ultima acum 4.2 zile | Google News, filtru:breach
+    https://news.google.com/rss/search?q=data+breach+Europe&hl=en&gl=GB&ceid=GB:en
+BleepingComputer | prio 82 | OK | 15 intrări, ultima acum 0.6 zile | filtru:breach
+    https://www.bleepingcomputer.com/feed/
+The Hacker News | prio 78 | OK | 50 intrări, ultima acum 0.2 zile | filtru:breach
+    https://feeds.feedburner.com/TheHackersNews
+Krebs on Security | prio 80 | OK | 10 intrări, ultima acum 3.4 zile | filtru:breach
+    https://krebsonsecurity.com/feed/
+CISA - advisories | prio 75 | OK | 30 intrări, ultima acum 1.0 zile | filtru:breach
+    https://www.cisa.gov/cybersecurity-advisories/all.xml
+SecurityWeek | prio 76 | OK | 10 intrări, ultima acum 0.0 zile | filtru:breach
+    https://www.securityweek.com/feed/
+Dark Reading | prio 72 | OK | 50 intrări, ultima acum 0.6 zile | filtru:breach
+    https://www.darkreading.com/rss.xml
+CyberScoop | prio 72 | OK | 10 intrări, ultima acum 0.8 zile | filtru:breach
+    https://cyberscoop.com/feed/
+Infosecurity Magazine | prio 68 | OK | 250 intrări, ultima acum 1.0 zile | filtru:breach
+    https://www.infosecurity-magazine.com/rss/news/
+Security Affairs | prio 66 | OK | 10 intrări, ultima acum 0.0 zile | filtru:breach
+    https://securityaffairs.com/wordpress/feed
+The Register - Security | prio 64 | OK | 50 intrări, ultima acum 0.1 zile | filtru:breach
+    https://www.theregister.co.uk/security/headlines.atom
+Troy Hunt | prio 72 | OK | 15 intrări, ultima acum 3.9 zile | filtru:breach
+    https://www.troyhunt.com/rss/
+CNIL - protecția datelor (FR) | prio 66 | OK | 10 intrări, ultima acum 1.0 zile | filtru:breach
+    https://www.cnil.fr/en/rss.xml
+Unit 42 | prio 62 | OK | 15 intrări, ultima acum 0.9 zile | filtru:breach
+    https://unit42.paloaltonetworks.com/feed/
+Cisco Talos | prio 62 | OK | 15 intrări, ultima acum 1.7 zile | filtru:breach
+    https://blog.talosintelligence.com/rss/
+Microsoft Security Blog | prio 60 | OK | 10 intrări, ultima acum 0.8 zile | filtru:breach
+    https://www.microsoft.com/en-us/security/blog/feed/
+CrowdStrike Blog | prio 58 | OK | 10 intrări, ultima acum 1.3 zile | filtru:breach
+    https://www.crowdstrike.com/en-us/blog/feed
+SentinelLabs | prio 56 | OK | 10 intrări, ultima acum 3.0 zile | filtru:breach
+    https://www.sentinelone.com/labs/feed
+Securelist (Kaspersky) | prio 56 | OK | 10 intrări, ultima acum 1.2 zile | filtru:breach
+    https://securelist.com/feed/
+Google Project Zero | prio 58 | OK | 10 intrări, ultima acum 1.2 zile | filtru:breach
+    https://googleprojectzero.blogspot.com/feeds/posts/default
+SANS Internet Storm Center | prio 56 | OK | 10 intrări, ultima acum 1.4 zile | filtru:breach
+    https://isc.sans.edu/rssfeed.xml
+Google Cloud - Threat Intelligence | prio 60 | OK | 20 intrări, ultima acum 9.1 zile | filtru:breach
+    https://cloudblog.withgoogle.com/topics/threat-intelligence/rss/
+Breșe și scurgeri - global (Google News) | prio 45 | OK | 100 intrări, ultima acum 0.1 zile | Google News, filtru:breach
+    https://news.google.com/rss/search?q=(%22data+breach%22+OR+%22data+leak%22+OR+ransomware)+-%22stock%22&hl=en&gl=US&ceid=US:en
