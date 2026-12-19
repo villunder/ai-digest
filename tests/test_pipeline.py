@@ -94,5 +94,20 @@ class HostLimitTest(unittest.TestCase):
         self.assertIsNot(d._host_sem("https://other.example/x")[1], s1)
 
 
+class DashboardRefreshButtonTest(unittest.TestCase):
+    def test_manual_refresh_button_in_page(self):
+        cwd = os.getcwd()
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)                     # build_web_dashboard scrie index.html în directorul curent
+            try:
+                with open(d.build_web_dashboard([]), encoding="utf-8") as f:
+                    page = f.read()
+            finally:
+                os.chdir(cwd)
+        self.assertEqual(page.count('class="refresh-btn"'), 1)
+        self.assertIn('onclick="refreshNow(this)"', page)
+        self.assertIn("function refreshNow(", page)
+
+
 if __name__ == "__main__":
     unittest.main()

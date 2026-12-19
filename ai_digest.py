@@ -737,6 +737,13 @@ header{margin-bottom:clamp(24px,4vw,44px)}
 .status i{width:10px;height:10px;border-radius:50%;background:var(--tools);flex:none}
 h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1;font-weight:800;letter-spacing:-.04em;margin:18px 0 12px;background:linear-gradient(100deg,var(--text) 0%,var(--claude) 60%,var(--tips) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.08em}
 .last-update{font-size:clamp(1rem,1.6vw,1.2rem);color:var(--muted);font-weight:500}
+.head-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px}
+.refresh-btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:.95rem;font-weight:600;min-height:48px;padding:8px 18px;border:1px solid var(--border);border-radius:999px;background:var(--surface);color:var(--text);cursor:pointer}
+.refresh-btn:hover{background:var(--surface-hover);border-color:var(--accent)}
+.refresh-btn:disabled{cursor:default;opacity:.85}
+.refresh-btn svg{width:18px;height:18px;flex:none}
+.refresh-btn.busy svg{animation:rf-spin .8s linear infinite}
+@keyframes rf-spin{to{transform:rotate(360deg)}}
 .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:clamp(10px,1.6vw,20px);margin-bottom:clamp(20px,3vw,32px)}
 .stat-card{position:relative;padding:clamp(16px,2.4vw,26px);border-radius:24px;background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow);overflow:hidden}
 .stat-card::after{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--border)}
@@ -772,12 +779,23 @@ h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:1;font-weight:800;letter-spaci
 footer.sig{margin-top:clamp(32px,5vw,60px);padding-top:20px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 @media (max-width:768px){.controls{display:contents}.search-box{display:block;width:100%;margin-bottom:12px}.tabs{position:sticky;top:8px;z-index:20;display:grid;grid-template-columns:repeat(6,1fr);gap:4px;width:100%;margin-bottom:18px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(16px);box-shadow:var(--shadow)}.tab-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px 2px;font-size:.72rem;line-height:1.15;min-height:54px}.tab-btn .count{display:block;margin:2px 0 0;font-size:1rem}.stats-grid{grid-template-columns:repeat(2,1fr)}}
 @media (hover:none){.card:hover{transform:none}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.refresh-btn.busy svg{animation:none}}
 """
 
 WEB_JS = """
 let currentTag='all';
 setInterval(()=>{if(!document.getElementById('searchInput').value)location.reload();},3600000);
+function refreshNow(btn){
+ if(btn.disabled)return;
+ if(!window.fetch||location.protocol==='file:'){location.reload();return;}
+ const lbl=btn.querySelector('.rf-label'),old=lbl.textContent;
+ btn.disabled=true;btn.classList.add('busy');lbl.textContent='Se reîncarcă…';
+ const fail=()=>{btn.classList.remove('busy');lbl.textContent='Reîncărcare eșuată';
+  setTimeout(()=>{lbl.textContent=old;btn.disabled=false;},2500);};
+ const ctl=window.AbortController?new AbortController():null,tm=setTimeout(()=>{if(ctl)ctl.abort();},8000);
+ fetch(location.pathname+location.search,{method:'HEAD',cache:'no-store',signal:ctl?ctl.signal:undefined})
+  .then(r=>{clearTimeout(tm);if(r.ok)location.reload();else fail();},()=>{clearTimeout(tm);fail();});
+}
 function saveState(){const q=document.getElementById('searchInput').value,p=[];
  if(currentTag!=='all')p.push('tag='+encodeURIComponent(currentTag));if(q)p.push('q='+encodeURIComponent(q));
  history.replaceState(null,'',p.length?'#'+p.join('&'):location.pathname+location.search);}
@@ -850,7 +868,10 @@ def build_web_dashboard(items):
 <body>
 <div class="container">
   <header>
-    <span class="status"><i aria-hidden="true"></i>{html.escape(SOURCES_LABEL)}</span>
+    <div class="head-row">
+      <span class="status"><i aria-hidden="true"></i>{html.escape(SOURCES_LABEL)}</span>
+      <button type="button" class="refresh-btn" onclick="refreshNow(this)" title="Reîncarcă pagina cu ultima versiune publicată"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg><span class="rf-label" aria-live="polite">Actualizează</span></button>
+    </div>
     <h1>AI Digest</h1>
     <p class="last-update">Claude, Claude Code și restul lumii AI &middot; sincronizat la {now_ro}</p>
   </header>
