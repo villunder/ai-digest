@@ -19,4 +19,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - name: Verifică toate sursele (eșuează dacă există surse moarte/învechite)
-        run: python check_sources.py | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          python check_sources.py | tee -a "$GITHUB_STEP_SUMMARY"
