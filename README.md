@@ -1,7 +1,7 @@
 # AI Digest
 
 Agregator automat de noutăți AI, **tips & tricks** și unelte, cu accent pe **Claude și Claude Code**.
-Construit după modelul `cyber-digest`, cu surse complet diferite (159 de feed-uri verificate, inclusiv România, UE și Gemini/Google) și regenerat **la fiecare 6 ore**.
+Construit după modelul `cyber-digest`, cu surse complet diferite (159 de feed-uri verificate, inclusiv România, UE și Gemini/Google) și regenerat **la fiecare 3 ore**.
 
 ## Ce produce
 - `index.html` – dashboard (GitHub Pages): filtre Claude / Tips / Unelte / Noutăți, căutare, temă dark/light.
@@ -28,7 +28,7 @@ python -m unittest discover -s tests
 ## Pe GitHub
 1. Settings → Pages → Source: **GitHub Actions**.
 2. (Opțional) Secrets: `SMTP_SERVER`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_TO`, `NTFY_TOPIC`.
-3. Actions → *AI Digest* → Run workflow. Apoi rulează singur la 6 ore (cron `23 */6 * * *`, UTC).
+3. Actions → *AI Digest* → Run workflow. Apoi rulează singur la 3 ore (cron `23 */3 * * *`, UTC).
 
 ## Breșe și scurgeri de date (`breach_sources.py`)
 Filă separată „Breșe”: ransomware.live (victime *revendicate*, max. 15), Ransomnews, Have I Been Pwned (breșe verificate),

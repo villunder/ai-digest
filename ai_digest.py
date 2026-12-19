@@ -834,7 +834,7 @@ def build_web_dashboard(items):
     {generate_cards_html(items)}
   </div>
   <p class="no-data" id="noMatch" hidden>Niciun rezultat pentru filtrul curent.</p>
-  <footer class="sig"><span>Surse publice (blogurile laboratoarelor, release-uri GitHub, practicieni, presă tech), agregate și ierarhizate automat.</span><span>Actualizat automat la fiecare 6 ore</span></footer>
+  <footer class="sig"><span>Surse publice (blogurile laboratoarelor, release-uri GitHub, practicieni, presă tech), agregate și ierarhizate automat.</span><span>Actualizat automat la fiecare 3 ore</span></footer>
 </div>
 <script>{WEB_JS}</script>
 </body>

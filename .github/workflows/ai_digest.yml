@@ -2,8 +2,8 @@ name: AI Digest
 
 on:
   schedule:
-    # La fiecare 6 ore (minutul 23 evită orele de vârf ale GitHub). Ora este UTC.
-    - cron: '23 */6 * * *'
+    # La fiecare 3 ore (minutul 23 evită orele de vârf ale GitHub). Ora este UTC.
+    - cron: '23 */3 * * *'
   workflow_dispatch:
     inputs:
       force_refresh:
