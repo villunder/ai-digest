@@ -19,14 +19,17 @@ Categorii (etichete):
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import copy
 import datetime
+import functools
 import html
 import ipaddress
 import json
 import os
+import random
 import re
 import smtplib
 import ssl
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -82,8 +85,9 @@ KW_BREACH_RO = ["atac cibernetic", "atacuri cibernetice", "atac informatic", "sc
                 "fraudă informatică", "amendă gdpr", "amenda gdpr", "ransomware", "phishing", "compromis", "compromise",
                 "incident de securitate", "vulnerabilitate"]
 KW_AI_RO = ["inteligenta artificiala", "inteligentei artificiale", "ia generativă",
-            "chatgpt", "openai", "anthropic", "claude", "gemini", "llm", "deepseek", "copilot", "robot", "robotică",
-            "machine learning", "model de limbaj", "agenți ai", "agent ai"]
+            "chatgpt", "openai", "anthropic", "claude", "gemini", "llm", "deepseek", "model de limbaj"]
+# Termeni ambigui (apar și în știri fără legătură cu AI): contează doar în titlu.
+KW_AI_RO_TITLE_ONLY = ["copilot", "robot", "robotică", "machine learning", "agenți ai", "agent ai"]
 KW_CLAIMED = ["unverified", "claim", "claims", "claimed", "alleged", "allegedly", "threat actor says"]
 KW_CONFIRMED = ["confirmed", "confirms", "disclosed", "discloses", "notified", "notifies", "warns customers",
                 "warns of", "admits", "acknowledged", "regulatory filing", "8-k"]
@@ -208,16 +212,24 @@ def fold(text):
     return "".join(c for c in unicodedata.normalize("NFD", text.lower()) if not unicodedata.combining(c))
 
 
+@functools.lru_cache(maxsize=None)
+def _kw_regex(keywords):
+    """O singură expresie compilată pentru toată lista (cuvinte întregi); lista e tuplu, deci cache-abilă."""
+    parts = [re.escape(k) if not k[0].isalnum() else r"\b" + re.escape(k) + r"\b" for k in keywords]
+    return re.compile("|".join(parts), re.IGNORECASE)
+
+
+_KW_BREACH_RO_FOLDED = tuple(fold(k) for k in KW_BREACH_RO)
+
+
 def contains_keyword(text, keywords):
-    for k in keywords:
-        pat = re.escape(k) if not k[0].isalnum() else r"\b" + re.escape(k) + r"\b"
-        if re.search(pat, text, re.IGNORECASE):
-            return True
-    return False
+    if not keywords:
+        return False
+    return _kw_regex(keywords if isinstance(keywords, tuple) else tuple(keywords)).search(text) is not None
 
 
 def count_keywords(text, keywords):
-    return sum(1 for k in keywords if contains_keyword(text, [k]))
+    return sum(1 for k in keywords if contains_keyword(text, (k,)))
 
 
 def strip_html(raw):
@@ -233,6 +245,20 @@ def first_not_none(*nodes):
 
 MAX_FEED_BYTES = 20_000_000
 
+# Politețe față de gazde cu rate-limit: cereri simultane maxime per gazdă + mică întârziere aleatorie la Google News.
+HOST_LIMITS = {"github.com": 4, "news.google.com": 3}
+DEFAULT_HOST_LIMIT = 6
+_HOST_SEMS = {}
+_HOST_LOCK = threading.Lock()
+
+
+def _host_sem(url):
+    host = (urllib.parse.urlparse(url).hostname or "").lower()
+    with _HOST_LOCK:
+        if host not in _HOST_SEMS:
+            _HOST_SEMS[host] = threading.Semaphore(HOST_LIMITS.get(host, DEFAULT_HOST_LIMIT))
+        return host, _HOST_SEMS[host]
+
 
 def _maybe_gunzip(body, content_encoding):
     """Unele CDN-uri (ex. deepmind.google) trimit gzip chiar fără Accept-Encoding; decomprimăm cu limită de mărime."""
@@ -247,6 +273,14 @@ def _maybe_gunzip(body, content_encoding):
 
 
 def _fetch(url, headers, timeout):
+    host, sem = _host_sem(url)
+    with sem:
+        if host == "news.google.com":
+            time.sleep(random.uniform(0.05, 0.4))
+        return _fetch_unlimited(url, headers, timeout)
+
+
+def _fetch_unlimited(url, headers, timeout):
     last = None
     for attempt in range(HTTP_RETRY_ATTEMPTS):
         try:
@@ -334,7 +368,8 @@ def fetch_single_feed(source, http_cache):
 
 def _fetch_single_url(source, http_cache):
     headers = {"User-Agent": f"Mozilla/5.0 (compatible; AIDigest/{VERSION})",
-               "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml, */*"}
+               "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml, */*",
+               "Accept-Encoding": "gzip"}
     entry = http_cache.get(source["url"], {})
     if entry.get("etag"):
         headers["If-None-Match"] = entry["etag"]
@@ -431,7 +466,7 @@ def save_cache(data):
     fd, tmp = tempfile.mkstemp(dir=d, text=True)
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
-            json.dump(data, f, ensure_ascii=False, indent=1)
+            json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         os.replace(tmp, CACHE_FILENAME)
     except Exception as e:
         if os.path.exists(tmp):
@@ -458,12 +493,14 @@ def classify(art, now_utc):
 
     is_breach_src = src.get("hint") == "breaches"
     if src.get("filter") == "breach":
-        if not (contains_keyword(text, KW_BREACH) or contains_keyword(fold(text), [fold(k) for k in KW_BREACH_RO])):
+        if not (contains_keyword(text, KW_BREACH) or contains_keyword(fold(text), _KW_BREACH_RO_FOLDED)):
             return False
     elif src.get("filter") == "ai_ro":
-        # „AI” scris cu majuscule (fără „ai” = „tu ai”) sau un termen românesc/brand clar.
+        # „AI” scris cu majuscule (fără „ai” = „tu ai”); termeni siguri oriunde, termeni ambigui doar în titlu.
+        strong = tuple(fold(k) for k in KW_AI_RO)
+        weak = tuple(fold(k) for k in KW_AI_RO_TITLE_ONLY)
         if not (re.search(r"\bAI\b|\bIA\b", art["title"] + " " + art["description"])
-                or contains_keyword(fold(text), [fold(k) for k in KW_AI_RO])):
+                or contains_keyword(fold(text), strong) or contains_keyword(fold(title), weak)):
             return False
     elif src.get("filter") and not contains_keyword(text, KW_AI):
         return False
@@ -1126,7 +1163,17 @@ def build_exports(items, generated_at=None):
     return json_text, "\n".join(md) + "\n"
 
 
+def build_sources_status():
+    """Starea fiecărei surse din ultima rulare: ok / rezervă folosită / eroare (pentru depanare și monitorizare)."""
+    rows = [{"name": n, "ok": bool(h.get("ok")), "status": h.get("status"), "fallback": h.get("fallback", 0)}
+            for n, h in sorted(FEED_HEALTH.items())]
+    return json.dumps({"sources": rows, "ok": sum(r["ok"] for r in rows), "total": len(rows),
+                       "on_fallback": [r["name"] for r in rows if r["fallback"]],
+                       "failed": [r["name"] for r in rows if not r["ok"]]}, ensure_ascii=False, indent=1) + "\n"
+
+
 def write_exports(items, out_dir=EXPORT_DIR):
+    _atomic_write(os.path.join(out_dir, "sources_status.json"), build_sources_status())
     j, m = build_exports(items)
     _atomic_write(os.path.join(out_dir, "digest_latest.json"), j)
     _atomic_write(os.path.join(out_dir, "digest_latest.md"), m)

@@ -43,10 +43,15 @@ Notă: monitorizarea propriilor e-mailuri/domenii în HIBP cere cheie API și nu
 Sursele oficiale câștigă în fața postărilor din comunitate; maxim 8 articole per sursă (2 pentru release-uri).
 
 
+## Ieșiri
+`index.html`, `out/digest_latest.{md,json}` (breșele separate: confirmate / revendicate) și `out/sources_status.json`
+(starea fiecărei surse din ultima rulare: ok, pe rezervă, eșuată). Toate sunt publicate pe Pages.
+
 ## Verificarea surselor
 `python check_sources.py` descarcă fiecare sursă exact ca aplicația și raportează: HTTP/rețea, `NU_E_XML` (HTML/blocat), `XML_INVALID`, `GOL` și `INVECHIT`.
 Pragurile de „învechit” depind de tip: release-uri > 60 zile, surse zilnice > 7 zile, bloguri/newslettere (`long`) > 120 zile; suprascriere cu `max_age_days`.
-Rulează automat luni (`.github/workflows/source-health.yml`) și pune raportul în rezumatul job-ului.
+Rulează automat luni (`.github/workflows/source-health.yml`), pune raportul în rezumatul job-ului și deschide/actualizează un issue „Surse moarte sau pe rezervă” (se închide singur când totul revine la normal).
+Sursele blocate pe IP-uri de datacenter au `fallbacks` (feed alternativ, apoi Google News `site:`); cererile sunt limitate per gazdă (`HOST_LIMITS`) ca să nu declanșeze rate-limit.
 
 ## Surse românești și Google News
 Sursele cu `gnews: True` sunt fluxuri Google News: titlul „X - Editor” se curăță (editorul apare pe card), iar titlurile trunchiate se deduplică față de sursa primară.

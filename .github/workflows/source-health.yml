@@ -7,18 +7,35 @@ on:
 
 permissions:
   contents: read
+  issues: write   # deschide/actualizează/închide issue-ul de alertă
 
 jobs:
   check:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - name: Verifică toate sursele (eșuează dacă există surse moarte/învechite)
+        id: check
         run: |
           set -o pipefail
-          python check_sources.py | tee -a "$GITHUB_STEP_SUMMARY"
+          python check_sources.py | tee report.txt | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Alertă (issue) pentru surse moarte sau pe rezervă
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f report.txt ] || exit 0
+          title="Surse moarte sau pe rezervă"
+          num=$(gh issue list --state open --search "in:title \"$title\"" --json number -q '.[0].number')
+          if grep -qE '^\s+\[(DEGRADAT|HTTP|RETEA|GOL|NU_E_XML|XML_INVALID|INVECHIT|URL_NESIGUR)\]' report.txt; then
+            { echo '```'; cat report.txt; echo '```'; echo; echo "Rulare: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"; } > body.md
+            if [ -n "$num" ]; then gh issue edit "$num" --body-file body.md; else gh issue create --title "$title" --body-file body.md; fi
+          elif [ -n "$num" ]; then
+            gh issue close "$num" --comment "Toate sursele răspund din nou."
+          fi
