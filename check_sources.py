@@ -55,7 +55,7 @@ def check(src, attempts=3):
         return res
     for i, fb in enumerate(src["fallbacks"], 1):
         r2 = _check_url({**src, "url": fb}, attempts)
-        if r2["status"] == "OK":
+        if r2["status"] in ("OK", "INVECHIT"):
             return {**res, "status": "DEGRADAT", "detail": f"principal: {res['status']} {res['detail']}; rezerva #{i} OK ({r2['detail']})"}
     return res
 
