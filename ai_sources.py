@@ -50,7 +50,6 @@ SOURCES = [
     {"name": "Eugene Yan", "url": "https://eugeneyan.com/rss/", "priority": 65, "hint": "tips", "filter": True, "long": True},
     {"name": "Addy Osmani", "url": "https://addyo.substack.com/feed", "priority": 75, "hint": "tips", "filter": True, "long": True, "fallbacks": ["https://addyosmani.com/rss.xml", "https://news.google.com/rss/search?q=site:addyo.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Martin Fowler", "url": "https://martinfowler.com/feed.atom", "priority": 75, "filter": True, "long": True},
-    {"name": "Kent Beck", "url": "https://tidyfirst.substack.com/feed", "priority": 65, "filter": True, "long": True, "fallbacks": ["https://news.google.com/rss/search?q=site:tidyfirst.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Vicki Boykis", "url": "https://vickiboykis.com/index.xml", "priority": 60, "filter": True, "long": True},
     {"name": "Andrej Karpathy", "url": "https://karpathy.bearblog.dev/feed/", "priority": 90, "long": True},
     {"name": "Sebastian Raschka", "url": "https://magazine.sebastianraschka.com/feed", "priority": 85, "long": True},
