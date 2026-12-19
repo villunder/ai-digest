@@ -49,6 +49,18 @@ def max_age_days(src):
 
 
 def check(src, attempts=3):
+    """Verifică principalul și, la nevoie, rezervele. DEGRADAT = principalul pică, dar o rezervă funcționează."""
+    res = _check_url(src, attempts)
+    if res["status"] in ("OK", "INVECHIT", "URL_NESIGUR") or not src.get("fallbacks"):
+        return res
+    for i, fb in enumerate(src["fallbacks"], 1):
+        r2 = _check_url({**src, "url": fb}, attempts)
+        if r2["status"] == "OK":
+            return {**res, "status": "DEGRADAT", "detail": f"principal: {res['status']} {res['detail']}; rezerva #{i} OK ({r2['detail']})"}
+    return res
+
+
+def _check_url(src, attempts=3):
     """Unele servere sunt intermitente (răspuns trunchiat / gzip): declarăm problemă doar dacă persistă."""
     r = None
     for _ in range(attempts):
@@ -100,8 +112,11 @@ def _check_once(src):
 def main():
     with ThreadPoolExecutor(16) as ex:
         res = list(ex.map(check, SOURCES))
-    bad = [r for r in res if r["status"] != "OK"]
-    print(f"Surse verificate: {len(res)} | OK: {len(res) - len(bad)} | probleme: {len(bad)}")
+    degraded = [r for r in res if r["status"] == "DEGRADAT"]
+    bad = [r for r in res if r["status"] not in ("OK", "DEGRADAT")]
+    print(f"Surse verificate: {len(res)} | OK: {len(res) - len(bad) - len(degraded)} | pe rezervă: {len(degraded)} | probleme: {len(bad)}")
+    for r in degraded:
+        print(f"  [DEGRADAT] {r['name']}: {r['detail']}")
     for r in sorted(bad, key=lambda r: r["status"]):
         print(f"  [{r['status']}] {r['name']} {r['detail']}\n      {r['url']}")
     if "--json" in sys.argv:

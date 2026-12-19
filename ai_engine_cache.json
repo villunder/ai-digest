@@ -192,9 +192,17 @@
    "cached_articles": []
   },
   "https://dev.to/feed/tag/claudecode": {
-   "etag": "W/\"d74bcafc93b83399b598f5aa9671b1ea\"",
+   "etag": "W/\"3ccd46a35f6a5d345f5bd7f0bdb3dd10\"",
    "last_modified": null,
    "cached_articles": [
+    {
+     "source": "DEV - Claude Code",
+     "title": "Claude Code model and effort level: choose by the cost of being wrong",
+     "link": "https://dev.to/yukikubota0810/claude-code-model-and-effort-level-choose-by-the-cost-of-being-wrong-3o8o",
+     "description": "I used to run every Claude Code request on the smartest model at the highest effort. It felt like the safe choice. After using Claude Code every day since early 2026 on client work and my own SaaS products, I now think defaulting to it is one of the biggest wastes of my time. The rule I use now fits...",
+     "date": "2026-12-19T13:00:00+00:00",
+     "date_unknown": false
+    },
     {
      "source": "DEV - Claude Code",
      "title": "Claude Code --allowedTools Needs dontAsk in Headless Runs",
@@ -281,14 +289,6 @@
      "link": "https://dev.to/gbti-network/herdr-power-tools-mods-that-add-git-review-an-editor-and-search-to-herdr-10mp",
      "description": "By Stefano Ginella, GBTI Network Supporter . Originally published on gbti.network . Coding agents write the code in a terminal. To see what they changed, you usually switch to an editor: find the files, read the diff, fix a small thing, commit and switch back. Herdr Power Tools brings those steps in...",
      "date": "2026-12-19T02:20:52+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - Claude Code",
-     "title": "Limitcast weekly update, Dec 18 — a Mac app with your live percent in the menu bar",
-     "link": "https://dev.to/samstull9007/limitcast-weekly-update-dec-18-a-mac-app-with-your-live-percent-in-the-menu-bar-4g8f",
-     "description": "Limitcast 0.26.3 is on npm, GitHub Releases and Homebrew. limitcast app now builds Limitcast.app on your Mac: a Dock icon, a dashboard window, Settings, and an optional menu bar item that shows an L and the percent used of your most used Claude, Codex or Grok window. The app runs the same limitcast ...",
-     "date": "2026-12-19T01:59:19+00:00",
      "date_unknown": false
     }
    ]
@@ -442,9 +442,57 @@
    ]
   },
   "https://dev.to/feed/tag/mcp": {
-   "etag": "W/\"39731f5938ba03ca894f559553a44a85\"",
+   "etag": "W/\"9d37b0009fe0b8de311468dfd16115cf\"",
    "last_modified": null,
    "cached_articles": [
+    {
+     "source": "DEV - MCP",
+     "title": "MCP Python SDK 2.4: a real OAuth client, and what breaks",
+     "link": "https://dev.to/madebybrain/mcp-python-sdk-24-a-real-oauth-client-and-what-breaks-3fc7",
+     "description": "The MCP Python SDK 2.4.0 is out. The headline is a built-in OAuth client, but the release also changes server behaviour in ways that can break tests, health checks and error handling. If you run MCP servers or clients in unattended jobs, this is a release to read before you bump a version pin. What ...",
+     "date": "2026-12-19T13:01:06+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - MCP",
+     "title": "Giving Claude & n8n 10 Lightweight Zero-Browser Data Tools via MCP (App Store 1★ Churn Mining, PDF Tables & Live Web RAG)",
+     "link": "https://dev.to/finnvy/giving-claude-n8n-10-lightweight-zero-browser-data-tools-via-mcp-app-store-1-churn-mining-pdf-3k26",
+     "description": "One of the fastest ways to make an AI Agent (Claude Desktop, Cursor, or an n8n AI workflow) genuinely useful in production is giving it fast, deterministic, pure-HTTP data tools via Model Context Protocol (MCP) . Heavy browser-based scraping tools often time out inside an LLM tool call (30–60s laten...",
+     "date": "2026-12-19T13:00:47+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - MCP",
+     "title": "Agent Skill Libraries vs DESIGN.md Steering Benchmark Index",
+     "link": "https://dev.to/pyvrenblog/agent-skill-libraries-vs-designmd-steering-benchmark-index-24m2",
+     "description": "TL;DR: DESIGN.md files steer agent UI output with zero runtime overhead, while taste-skill v2.6 adds browser verification and art-direction skills at the cost of extra CLI install steps and token context. CLI coding agents produce generic UI unless you steer them with explicit design constraints. Tw...",
+     "date": "2026-12-19T13:00:21+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - MCP",
+     "title": "One TypeScript codebase as an Apify batch Actor and a Standby MCP server",
+     "link": "https://dev.to/mrwolf-dev/one-typescript-codebase-as-an-apify-batch-actor-and-a-standby-mcp-server-3k7g",
+     "description": "I build Actors on Apify; the example here is mine ( mr.wolf/seo-audit-mcp-server , MIT, source linked at the end). Code excerpts are copied from the repository as of 28 November 2026. I wanted every Actor I publish to work two ways from the same code. As a normal batch Actor, you pass input, it fill...",
+     "date": "2026-12-19T13:00:16+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - MCP",
+     "title": "WhatsApp Official API Pricing & Multi-Agent TCO Teardown in Brazil (2026/2027) — Plus MCP & TypeScript SDK Notes",
+     "link": "https://dev.to/leoff/whatsapp-official-api-pricing-multi-agent-tco-teardown-in-brazil-20262027-plus-mcp--2apo",
+     "description": "If you build or operate WhatsApp automation for Brazilian SMBs, clinics, or sales teams, total cost of ownership (TCO) rarely matches the headline SaaS price. Here is a transparent breakdown of the real numbers in BRL ( +55 ) as of December 2026, covering Meta's Official Cloud API rates, multi-agent...",
+     "date": "2026-12-19T12:53:09+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - MCP",
+     "title": "Agentic Resource Discovery (ARD): Publish ard.json in 2026",
+     "link": "https://dev.to/balaji_seenivasan_654eac4/agentic-resource-discovery-ard-publish-ardjson-in-2026-16ao",
+     "description": "ARD v1.0 (December 17, 2026): publish one manifest, let registries index it, and let AI clients search by task. Short answer: Agentic Resource Discovery (ARD) is an open specification, released as v1.0 on December 17, 2026, that lets AI clients find MCP servers, A2A agents, Skills and other agentic ...",
+     "date": "2026-12-19T12:49:20+00:00",
+     "date_unknown": false
+    },
     {
      "source": "DEV - MCP",
      "title": "Batch-compress a folder of screenshots by asking your AI assistant (MCP on macOS)",
@@ -491,54 +539,6 @@
      "link": "https://dev.to/orakul/mitigating-excessive-agency-in-autonomous-cms-administration-an-mcp-security-guide-1ipa",
      "description": "When autonomous LLM-driven agents transition from conversational assistants to active administrators on production infrastructure, traditional perimeter defense and system prompt constraints rapidly degrade. Granting an LLM direct API access to maintain content management systems, update dependencie...",
      "date": "2026-12-19T12:20:38+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - MCP",
-     "title": "Zero-Proxy B2B Data Pipelines for AI Agents & n8n: SAM.gov, SEC Form D, CMS Medicare NPI & EU VAT at ~$0.09/1k Records",
-     "link": "https://dev.to/tuananh_pham/zero-proxy-b2b-data-pipelines-for-ai-agents-n8n-samgov-sec-form-d-cms-medicare-npi-eu-vat-4df0",
-     "description": "Most B2B data scrapers fail for the same two reasons: brittle browser DOM selectors and residential proxy bills that eat all margin. When AI agents (Claude Code, Cursor, Codex) or n8n workflows drive headless browsers to collect B2B leads, latency spikes to 60–180 seconds per batch and token costs e...",
-     "date": "2026-12-19T12:15:58+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - MCP",
-     "title": "Two keys for a retry-safe MCP lead enrichment pipeline",
-     "link": "https://dev.to/swiftforged/two-keys-for-a-retry-safe-mcp-lead-enrichment-pipeline-4jfn",
-     "description": "A startup launches on Hacker News. Its repository also trends on GitHub. Then a worker retries the first delivery. How many records should the CRM get? One account, two pieces of evidence and zero extra records for the retry. A single deduplication key makes that surprisingly hard. Key everything by...",
-     "date": "2026-12-19T12:13:18+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - MCP",
-     "title": "Why LLMs Hallucinate Chinese Astrology (And How I Built a Deterministic MCP Server to Fix It)",
-     "link": "https://dev.to/usvirtualstaging/why-llms-hallucinate-chinese-astrology-and-how-i-built-a-deterministic-mcp-server-to-fix-it-3bmp",
-     "description": "If you ask Claude or ChatGPT to calculate your BaZi (Chinese Four Pillars of Destiny) chart, it will answer with total confidence—and get it wrong about half the time. It’s not because the model doesn’t know the theory. It’s because LLMs are terrible at astronomical calendar math. To compute a Four ...",
-     "date": "2026-12-19T12:12:41+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - MCP",
-     "title": "Honest labels in 21 languages without splitting the cache: an MCP server for wedding shopping",
-     "link": "https://dev.to/ohadfarkash/honest-labels-in-21-languages-without-splitting-the-cache-an-mcp-server-for-wedding-shopping-1842",
-     "description": "Marketplace titles are written for search, not for truth: \"100PCS Rose Gold Bride To Be Balloon Arch Kit Personalized Name Banner 925 Silver Party Decoration\". A shopper, or an AI assistant reading it for one, needs to know a few things the title doesn't say: the balloons arrive flat, \"100 pcs\" incl...",
-     "date": "2026-12-19T12:08:54+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - MCP",
-     "title": "Testing a shared memory store against Claude Code's built-in memory",
-     "link": "https://dev.to/olshen/testing-a-shared-memory-store-against-claude-codes-built-in-memory-4cdi",
-     "description": "8 to 10 November 2026 · Claude Code 2.1.301 · GLM-5.3-Flash and Claude Haiku 5.5 I use one memory store, olsh-memory, for all my AI assistants: Claude Code, Codex, ChatGPT and Hermes Agent. Each of them also has its own memory. I wanted to measure what the shared store adds, and how it fails. The ta...",
-     "date": "2026-12-19T12:05:42+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - MCP",
-     "title": "SiteLens + Apify Actors in 1 Minute: n8n, Claude MCP, and Node/Python Quickstart (Copy-Paste)",
-     "link": "https://dev.to/sebitlab/sitelens-apify-actors-in-1-minute-n8n-claude-mcp-and-nodepython-quickstart-copy-paste-1id2",
-     "description": "You want one URL or one keyword turned into usable data — an SEO audit, a competitor's running ads, the hook of a winning Reel, what people say on Threads, or a podcast transcript — without writing a scraper or opening a browser. This is the 60-second path: one open-source repo, two API keys, and th...",
-     "date": "2026-12-19T11:55:52+00:00",
      "date_unknown": false
     }
    ]
@@ -696,7 +696,7 @@
    ]
   },
   "https://www.interconnects.ai/feed": {
-   "etag": "W/\"86ca5-GTQsy6Vox3jgHFaU8FGB7eL43/o\"",
+   "etag": "W/\"86ca5-lFJR0y/aH8GNl1lCNpVoiYlAlwk\"",
    "last_modified": null,
    "cached_articles": [
     {
@@ -732,7 +732,7 @@
    ]
   },
   "https://garymarcus.substack.com/feed": {
-   "etag": "W/\"4f18a-7wXQWqz+JHUGm5qbv7f4TmbaDrg\"",
+   "etag": "W/\"4f18a-32/VYzLkwlULKqaHOElEgipz+co\"",
    "last_modified": null,
    "cached_articles": []
   },
@@ -1014,7 +1014,7 @@
    ]
   },
   "https://www.understandingai.org/feed": {
-   "etag": "W/\"8dfda-6B4iIfmZpoNv9UAOoI5grtB/UAM\"",
+   "etag": "W/\"8dfda-NBxH8a8ooidrn/cpLtfujiWnrh8\"",
    "last_modified": null,
    "cached_articles": [
     {
@@ -1122,7 +1122,7 @@
    ]
   },
   "https://www.dwarkesh.com/feed": {
-   "etag": "W/\"176f97-3Q/bME0zgRHX91YKM3QWWq7ldd0\"",
+   "etag": "W/\"176f97-+Jg3WTPGN1DwEdBDFCR1OiQP/qs\"",
    "last_modified": null,
    "cached_articles": []
   },
@@ -1166,7 +1166,7 @@
   },
   "https://www.latent.space/feed": {
    "etag": null,
-   "last_modified": null,
+   "last_modified": "Sat, 19 Dec 2026 13:00:05 GMT",
    "cached_articles": [
     {
      "source": "Latent Space",
@@ -1766,6 +1766,15 @@
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
+     "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
+     "description": "",
+     "date": "2026-12-19T12:04:45+00:00",
+     "date_unknown": false,
+     "publisher": "The Decoder"
+    },
+    {
+     "source": "Claude / Anthropic - presă (Google News)",
      "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
      "description": "",
@@ -1799,15 +1808,6 @@
      "date": "2026-12-17T21:15:21+00:00",
      "date_unknown": false,
      "publisher": "Mashable"
-    },
-    {
-     "source": "Claude / Anthropic - presă (Google News)",
-     "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
-     "description": "",
-     "date": "2026-12-19T12:04:45+00:00",
-     "date_unknown": false,
-     "publisher": "The Decoder"
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
@@ -1919,21 +1919,21 @@
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
-     "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
-     "description": "",
-     "date": "2026-12-17T18:40:32+00:00",
-     "date_unknown": false,
-     "publisher": "Reuters"
-    },
-    {
-     "source": "Claude / Anthropic - presă (Google News)",
      "title": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
      "description": "",
      "date": "2026-12-17T22:29:00+00:00",
      "date_unknown": false,
      "publisher": "SiliconANGLE"
+    },
+    {
+     "source": "Claude / Anthropic - presă (Google News)",
+     "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbHZkV3owd1B2cE5PWEJFenpUUHBwaEVRc1AtWGQwS1BYeVJuVnB4MU5XZ1N3RFFxVzBNSDRnalV2TVh0ckl1c0RYMWVZVDZkSGxoYzlGbmJGRXVFVmFjbFZCZFNIRDR1dFI5dWZNOWkwMUtVX2lqSUZPM2d6dWUtV1pwd2s1anBTN3Q5VzVBekMwVHNfWENub3pqMWw2ekViTU01TTBIYzVUa1pfdXEzRHhEXzBQWl8ySFE?oc=5",
+     "description": "",
+     "date": "2026-12-17T18:40:32+00:00",
+     "date_unknown": false,
+     "publisher": "Reuters"
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
@@ -2027,12 +2027,12 @@
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
-     "title": "Anthropic deploys fix for issues affecting Claude",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbi1oeE41MmR2bDNLWndjQ0F3Zl9JalgwQ2o3VkpqMFUwQV92Z0RqYVZ5WUNMbGRlOHVpdHhQd2NIenJINUVaY1NzNWdpVHRUaWRTT2xGUlJYLV9Fb0d3ZTNISGlidEdlc0J2RElla1VLOERWRFJmYlFKSmNZdUd0T0lnU1NKVk9GbHFYSHE0aWtPOU5kdkN2ME9B?oc=5",
+     "title": "What are Anthropic's Claude Conjectures? Hundreds of untested AI biology ideas, and $100 million to test them",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGVlZTN3bUJDckRkX2hyOFJCOXh6QWJhSWd2UTFWVEg2UVhzVVNpdlNMVDR4eThXTUVwUnpXaUhHSVl0a1NRVU1yVEVxcVlFUVgwUkp5d2c0azY4WUFWVXZNdGlTR1J1dFhqbmx0VU42bHNYXzBwQzhYNVNwWjBMU0hXOVJ1SGVhMTdIeWI4QlBzR0NNX0p3LWJKRlk0UGZNV2dRaGROeWhkRDRMWlpVNlFtX0xiR2c?oc=5",
      "description": "",
-     "date": "2026-12-18T15:38:00+00:00",
+     "date": "2026-12-17T21:23:29+00:00",
      "date_unknown": false,
-     "publisher": "Breakingthenews.net"
+     "publisher": "Nacionale"
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
@@ -2045,12 +2045,12 @@
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
-     "title": "What are Anthropic's Claude Conjectures? Hundreds of untested AI biology ideas, and $100 million to test them",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGVlZTN3bUJDckRkX2hyOFJCOXh6QWJhSWd2UTFWVEg2UVhzVVNpdlNMVDR4eThXTUVwUnpXaUhHSVl0a1NRVU1yVEVxcVlFUVgwUkp5d2c0azY4WUFWVXZNdGlTR1J1dFhqbmx0VU42bHNYXzBwQzhYNVNwWjBMU0hXOVJ1SGVhMTdIeWI4QlBzR0NNX0p3LWJKRlk0UGZNV2dRaGROeWhkRDRMWlpVNlFtX0xiR2c?oc=5",
+     "title": "Anthropic deploys fix for issues affecting Claude",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbi1oeE41MmR2bDNLWndjQ0F3Zl9JalgwQ2o3VkpqMFUwQV92Z0RqYVZ5WUNMbGRlOHVpdHhQd2NIenJINUVaY1NzNWdpVHRUaWRTT2xGUlJYLV9Fb0d3ZTNISGlidEdlc0J2RElla1VLOERWRFJmYlFKSmNZdUd0T0lnU1NKVk9GbHFYSHE0aWtPOU5kdkN2ME9B?oc=5",
      "description": "",
-     "date": "2026-12-17T21:23:29+00:00",
+     "date": "2026-12-18T15:38:00+00:00",
      "date_unknown": false,
-     "publisher": "Nacionale"
+     "publisher": "Breakingthenews.net"
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
@@ -2171,19 +2171,19 @@
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
-     "title": "Anthropic Previews Rattle, a Language Built for Proofs",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5",
+     "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmxXT053V2o2TVA5M3VRc25IaWpVdlJtalJmN19mSnVwMk1vTzQtUmFrWkxRcjJGVjRZaS1MUEdQdjBVRFo1c0h4Tm1tMVZ0OTFIeEZzMmdyR0J3Y2E2eGNKandqQTBDRkJZOGtjRExfUllnVy1jSlJ5ZFl1b1dOR3JHbExmU1l6dGEwdUVlajdRZw?oc=5",
      "description": "",
-     "date": "2026-12-18T18:49:49+00:00",
+     "date": "2026-12-17T23:34:41+00:00",
      "date_unknown": false,
      "publisher": "The Defiant"
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
-     "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmxXT053V2o2TVA5M3VRc25IaWpVdlJtalJmN19mSnVwMk1vTzQtUmFrWkxRcjJGVjRZaS1MUEdQdjBVRFo1c0h4Tm1tMVZ0OTFIeEZzMmdyR0J3Y2E2eGNKandqQTBDRkJZOGtjRExfUllnVy1jSlJ5ZFl1b1dOR3JHbExmU1l6dGEwdUVlajdRZw?oc=5",
+     "title": "Anthropic Previews Rattle, a Language Built for Proofs",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG1Fc1M5NlVRd2NNVS1fRmc2TGtDdTlKamJmYzk2OFhiV3F6dENZTGsxbmYwRVAyRWlaME1CeDNaREVnM001bUZocXpBYmFHMjVkY05zSUpCYzdWRGlPY0twa0VNdXZGVVhSbjNpQi14andMU1hSdGZ5VGU4NVZ5WXVEV0hPZHNoRHZiNVNGZU0?oc=5",
      "description": "",
-     "date": "2026-12-17T23:34:41+00:00",
+     "date": "2026-12-18T18:49:49+00:00",
      "date_unknown": false,
      "publisher": "The Defiant"
     },
@@ -2270,21 +2270,21 @@
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
-     "title": "Anthropic’s Claude Discovers Thousands of Surprising Biological Connections Scientists May Have Missed",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3h6VXJuVHg1cDNJUmZPUXM1LTk1Zjh1NmpxNE1NVDBUME9zc1FBRUVVdTVjRHYwNXctTUUwRkVES0J4bXRuSUJkT3NMTXBNNkJzYzF2ZUUtdDRLNFpwZnIxRXFzUHRFRzhjMVNYRXhFNUZmNDdlbHh0NzlhTkZmTF9veVpoU29EWTdJU0tQeVladzctSm5sVTh4cDVQLVZrU3JRZVRlSQ?oc=5",
-     "description": "",
-     "date": "2026-12-18T15:10:03+00:00",
-     "date_unknown": false,
-     "publisher": "Yahoo Tech"
-    },
-    {
-     "source": "Claude / Anthropic - presă (Google News)",
      "title": "Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy?",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0phVWQwNVY4ZHFLOFZDSDgzeEI1UkZJZVY2V1NwblZod05Za2Foekp1aVlVVG1QaXBFTVFHX3V2UjkyanFIQnFBVkllSlFETUloOHZ1MWJ1WWdLS2F1Ykl1T3h4X3d4bWxhSTVvMHp0MU5sc1N6amdCTGRHb045N3czMWluNWg4ZW5PUmVRb3JVUQ?oc=5",
      "description": "",
      "date": "2026-12-18T18:56:00+00:00",
      "date_unknown": false,
      "publisher": "Nasdaq"
+    },
+    {
+     "source": "Claude / Anthropic - presă (Google News)",
+     "title": "Anthropic’s Claude Discovers Thousands of Surprising Biological Connections Scientists May Have Missed",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU3h6VXJuVHg1cDNJUmZPUXM1LTk1Zjh1NmpxNE1NVDBUME9zc1FBRUVVdTVjRHYwNXctTUUwRkVES0J4bXRuSUJkT3NMTXBNNkJzYzF2ZUUtdDRLNFpwZnIxRXFzUHRFRzhjMVNYRXhFNUZmNDdlbHh0NzlhTkZmTF9veVpoU29EWTdJU0tQeVladzctSm5sVTh4cDVQLVZrU3JRZVRlSQ?oc=5",
+     "description": "",
+     "date": "2026-12-18T15:10:03+00:00",
+     "date_unknown": false,
+     "publisher": "Yahoo Tech"
     },
     {
      "source": "Claude / Anthropic - presă (Google News)",
@@ -2772,15 +2772,15 @@
    ]
   },
   "https://github.com/modelcontextprotocol/python-sdk/releases.atom": {
-   "etag": "W/\"4d1dc713143bf803e778cfa60a749456\"",
+   "etag": "W/\"b2cd7ffa0f09a1b98f0e3c30390bff8b\"",
    "last_modified": null,
    "cached_articles": [
     {
      "source": "MCP Python SDK - Release-uri",
-     "title": "MCP Python SDK v2.4.0",
+     "title": "MCP Python SDK v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
      "link": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-     "description": "Version 2.4.0 adds four major features: A new OAuth client. Pass auth= to Client , and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, background services and web applications with many users. Skills. A server can publish Agent Skills alongside its tools, and a client can...",
-     "date": "2026-12-18T23:33:21+00:00",
+     "description": "🔐 New OAuth client, Skills, extensions API, and middleware mcp 2.4.0 introduces a batteries-included OAuth client ( mcp.client.oauth ), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10. pip instal...",
+     "date": "2026-12-19T12:58:27+00:00",
      "date_unknown": false
     }
    ]
@@ -3201,7 +3201,7 @@
      "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
      "link": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps",
      "description": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledMod...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3209,7 +3209,7 @@
      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
      "link": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus",
      "description": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3217,7 +3217,7 @@
      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
      "link": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns",
      "description": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs ...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3225,7 +3225,7 @@
      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
      "link": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity",
      "description": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3233,7 +3233,7 @@
      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
      "link": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a",
      "description": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, whe...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3241,7 +3241,7 @@
      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
      "description": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity ...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3249,7 +3249,7 @@
      "title": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
      "link": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
      "description": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent e...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3257,7 +3257,7 @@
      "title": "Evaluating sandbox agents with Harbor on Gemini platform",
      "link": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
      "description": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3265,7 +3265,7 @@
      "title": "Google AI Studio: Publish more, see your data, track usage",
      "link": "https://developers.googleblog.com/publish-more-apps-google-ai-studio",
      "description": "Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3273,7 +3273,7 @@
      "title": "Tuning evaluation metrics to your agent's domain",
      "link": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain",
      "description": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement determinis...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3281,7 +3281,7 @@
      "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
      "link": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog",
      "description": "Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3289,7 +3289,7 @@
      "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
      "link": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax",
      "description": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, c...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3297,7 +3297,7 @@
      "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
      "link": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm",
      "description": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live strea...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3305,7 +3305,7 @@
      "title": "What's new in TensorFlow 2.22",
      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222",
      "description": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3313,7 +3313,7 @@
      "title": "Securing machine-to-machine access to Gemini Enterprise agents",
      "link": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents",
      "description": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Serv...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3321,7 +3321,7 @@
      "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
      "link": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x",
      "description": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup o...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3329,7 +3329,7 @@
      "title": "Bringing Health AI to the Edge with MedGemma 2",
      "link": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2",
      "description": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3337,7 +3337,7 @@
      "title": "On-device structured decisions in Google AI Edge Gallery",
      "link": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery",
      "description": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Bu...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3345,7 +3345,7 @@
      "title": "Longitudinal simulations for evaluating AI health agents",
      "link": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
      "description": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent ...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     },
     {
@@ -3353,7 +3353,7 @@
      "title": "Catch token misuse with Agent Anomaly Detection",
      "link": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection",
      "description": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statist...",
-     "date": "2026-12-19T12:54:20.356228+00:00",
+     "date": "2026-12-19T13:01:18.246776+00:00",
      "date_unknown": true
     }
    ]
@@ -3503,7 +3503,7 @@
    ]
   },
   "https://www.theguardian.com/technology/artificialintelligenceai/rss": {
-   "etag": "W/\"hash2223469810003066033\"",
+   "etag": "W/\"hash-7190159472743522449\"",
    "last_modified": null,
    "cached_articles": [
     {
@@ -4418,7 +4418,7 @@
      "title": "Meet the new Gemini agent, built to stay steps ahead",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
      "description": "",
-     "date": "2026-12-19T12:41:10+00:00",
+     "date": "2026-12-19T12:55:59+00:00",
      "date_unknown": false,
      "publisher": "blog.google"
     },
@@ -4586,21 +4586,21 @@
     },
     {
      "source": "Gemini / AI Studio / Vertex - presă (Google News)",
-     "title": "Gemini Helium Now On Google AI Mode For Subscribers",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFOGlubjE2Q0VPMGhnZ0JFckk0ZHQ0TERIdC11NUF1Q3BfOFN3QjA4SnJMWWtRWUNlZUpPaVJkb2pHRjMxMXB2dk4yTko2end3VjVPaHpOMjgtRk1IdE50Yl9GZ2J4YjVPQndaTEJFeTUwUzQ3bk1z?oc=5",
-     "description": "",
-     "date": "2026-12-18T16:45:00+00:00",
-     "date_unknown": false,
-     "publisher": "Search Engine Roundtable"
-    },
-    {
-     "source": "Gemini / AI Studio / Vertex - presă (Google News)",
      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObF9BX3FRZU0yV0t0cC14MGVVRlc1ei0xbXh0Uzk4Z2NHaGZfa3BRdnlOWXY1aDQzdlh5QnoxSW5mYXVpMjctRjlOTlR4VGNMTTVMaURoR3QzSGNZc1gxZnpiUXhSSDV3TVkxVk1PQ3l3WU9QdHZ5Y1ZGR19vdGwwUWVndEFIYWdYNEd2NU5Kb19GakMyM200cGt5TmJiTFY5ajBKMHJrWkEydw?oc=5",
      "description": "",
      "date": "2026-12-18T18:34:29+00:00",
      "date_unknown": false,
      "publisher": "The Decoder"
+    },
+    {
+     "source": "Gemini / AI Studio / Vertex - presă (Google News)",
+     "title": "Gemini Helium Now On Google AI Mode For Subscribers",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFOGlubjE2Q0VPMGhnZ0JFckk0ZHQ0TERIdC11NUF1Q3BfOFN3QjA4SnJMWWtRWUNlZUpPaVJkb2pHRjMxMXB2dk4yTko2end3VjVPaHpOMjgtRk1IdE50Yl9GZ2J4YjVPQndaTEJFeTUwUzQ3bk1z?oc=5",
+     "description": "",
+     "date": "2026-12-18T16:45:00+00:00",
+     "date_unknown": false,
+     "publisher": "Search Engine Roundtable"
     },
     {
      "source": "Gemini / AI Studio / Vertex - presă (Google News)",
@@ -5024,15 +5024,6 @@
      "date": "2026-12-18T08:49:43+00:00",
      "date_unknown": false,
      "publisher": "OrcaRouter"
-    },
-    {
-     "source": "Gemini / AI Studio / Vertex - presă (Google News)",
-     "title": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT2NyVTFDVTExdzVxeG9Cdm81UkdJQTNCdG53OV9TdXZzQnVISEtZamFyZllKdElWUnNPbm51R0gteTRSa1A1c2hQbnlBOTVLbVpOVGRaSnZlUEU2RkVTM2JjTmxzVGVzaXBzS2NDX284Y1lTVHhlQ1I3b2d0OS1IRHFtd2NraDk5WDllNDlIZHJkWWVRbkIydGpOTUREN2wxb0tzdkNjMUh5WDRlRjZ4UHQzam1SdU1fNnVBQVF0RkF1N2tKQjRHNTRyUHZibm5WWWJj?oc=5",
-     "description": "",
-     "date": "2026-12-18T16:16:00+00:00",
-     "date_unknown": false,
-     "publisher": "24/7 Wall St."
     }
    ]
   },
@@ -5537,9 +5528,17 @@
    ]
   },
   "https://www.hotnews.ro/rss": {
-   "etag": "\"5c49e634d763bdeb1cbcb845ab675890\"",
-   "last_modified": "Sat, 19 Dec 2026 12:48:26 GMT",
+   "etag": "\"04f963ed0688d0f440af8046f9479ef0\"",
+   "last_modified": "Sat, 19 Dec 2026 12:57:22 GMT",
    "cached_articles": [
+    {
+     "source": "HotNews",
+     "title": "Un tren de pasageri care străbate deșertul a fost transformat în viermele de nisip din „Dune”, în Abu Dhabi",
+     "link": "https://hotnews.ro/un-tren-de-pasageri-care-strabate-desertul-a-fost-transformat-in-viermele-de-nisip-din-dune-in-abu-dhabi-2437243",
+     "description": "Rețeaua feroviară națională din Emiratele Arabe Unite a transformat unul dintre trenurile sale care traversează deșertul într-un vierme de nisip uriaș inspirat din universul „Dune”, relatează publicația Abu Dhabi Media Office. Etihad Rail a încheiat un parteneriat cu Creative Media Authority, Abu Dh...",
+     "date": "2026-12-19T12:54:28+00:00",
+     "date_unknown": false
+    },
     {
      "source": "HotNews",
      "title": "„A ieșit sufletul din mine”. Rihanna a povestit în instanță ce s-a întâmplat la atacul armat din martie",
@@ -5691,21 +5690,21 @@
      "description": "Administraţia Naţională de Meteorologie a emis sâmbătă mai multe atenţionări Cod galben de ceaţă, valabile în prima parte a zilei în zone din 18 judeţe, potrivit Agerpres. Până la ora 12:00, ceaţa va determina vizibilitate redusă, local sub 200 m şi izolat sub 50 m ce va favoriza, în funcţie de cond...",
      "date": "2026-12-19T08:18:58+00:00",
      "date_unknown": false
-    },
-    {
-     "source": "HotNews",
-     "title": "Lovitură majoră pentru Dune 3: proiecțiile au fost anulate în China. Totul a plecat de la declarația unei costumiere",
-     "link": "https://hotnews.ro/lovitura-majora-pentru-dune-3-proiectiile-au-fost-anulate-in-china-totul-a-plecat-de-la-declaratia-unei-costumiere-2437001",
-     "description": "Avanpremiera oficială în China a superproducției americane „Dune: Partea a treia” a fost anulată, a anunțat sâmbătă un cont oficial al filmului, în urma unei polemici cu privire la un costum inspirat de Dalai Lama, potrivit presei de la Hollywood și AFP. „Evenimentul, precum și proiecțiile asociate,...",
-     "date": "2026-12-19T07:52:48+00:00",
-     "date_unknown": false
     }
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "etag": "\"d1bac3e78625ef7a18bbceafdc0c0c80\"",
+   "etag": "\"3bdfc6e51b91ee816f911f0a7aa846bd\"",
    "last_modified": null,
    "cached_articles": [
+    {
+     "source": "The Verge - AI",
+     "title": "Our favorite Installer things of 2026",
+     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+     "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone ...",
+     "date": "2026-12-19T08:00:00-05:00",
+     "date_unknown": false
+    },
     {
      "source": "The Verge - AI",
      "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -6035,9 +6034,17 @@
    ]
   },
   "https://www.kdnuggets.com/feed": {
-   "etag": "\"8ed9ae6e6a4e693636cbc4cce5ed62c7\"",
-   "last_modified": "Fri, 18 Dec 2026 22:08:11 GMT",
+   "etag": "\"2abede433575a629e32a0f456e98b06a\"",
+   "last_modified": "Sat, 19 Dec 2026 13:00:00 GMT",
    "cached_articles": [
+    {
+     "source": "KDnuggets",
+     "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+     "link": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+     "description": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
+     "date": "2026-12-19T13:00:00+00:00",
+     "date_unknown": false
+    },
     {
      "source": "KDnuggets",
      "title": "The Data Scientist Who Never Built a Model",
@@ -6108,14 +6115,6 @@
      "link": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
      "description": "A step-by-step guide to setting up Claude Code GitHub Actions.",
      "date": "2026-12-14T15:00:00+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "KDnuggets",
-     "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-     "link": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-     "description": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle.",
-     "date": "2026-12-14T13:00:00+00:00",
      "date_unknown": false
     }
    ]
@@ -6301,12 +6300,30 @@
     },
     {
      "source": "Inteligență artificială în România (Google News)",
+     "title": "„Odihniți-vă de Crăciun!” Ce ne așteaptă în 2027, potrivit cofondatorului Anthropic. Musk îi dă dreptate",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0tQTktCQjd1Y1RqTXlsUGhsYWhjS0dpbFg1dENJaFo1QzBSM25wQW1PdDdSX1h6S0VFUTloZkEzWEV5dUs3bEQ0RFJzelBzMDhFaEE3QmNRb0VEUzdFd3puVXRqQzVyUVphNy1tR0xwNjBiTVZtbkUyOWYxbGpjcTNGM21KMmRDaVFjQzFxTHk3VkNZT2xXY0NNS19tejhaOG8zdmtPcmZjSDRvd2VpVkRydmtKeENsc0JHY0pOblI4TTFUVXVWRXF3?oc=5",
+     "description": "",
+     "date": "2026-12-19T09:15:00+00:00",
+     "date_unknown": false,
+     "publisher": "Newsweek România"
+    },
+    {
+     "source": "Inteligență artificială în România (Google News)",
      "title": "Cofondatorul Anthropic îi sfătuiește pe oameni să „doarmă bine de Crăciun”: „Anul 2027 va fi de zece ori...",
      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdXBaNzdheEtINWZERFBGT0U0bnZHRDlUU2JRRlRyUmgzVGdFaDZCRC1WVkVacUlLY1FFajRFUWpId29FLVdEVzlZMmVlQ3plb1ZYQUZtMlhncWlQVGQ5RjFCVDFzcGNrN09TM21maWRWNXJPY2thQjZOXzR4SmZwdkxENjJEOVowZUpoNWdWel9jNmdteWRmQzZZaTRid1kza3V0NF8wamliVVJ1S0hXNHQ0R29Rb2VhYlVwNG5nNXhNSE9BN2R0Q0RRTlg2LTg0anlISDQ4bTMzYWlJQVZiX1dvRHplVWEyR1ZwUW15TVpMSVdwZFdHMHA2MEtkWUNtbkdJaWZGWHBRVUnSAZYCQVVfeXFMTjVXSmViYlpYaElXTk5oTDBQSWpYMnJVYllkSGNKVUF4blJUSTg3QnpXbTZMY0hTZEdKOXZzU1Bmd1BSOE5yVnRZaTNHSG8wVVRtZHNvMEktTi1XSFpjT0hhcWx3NnVoOGlRUG8wQTBKLVhhdVpmTVQ3SnFLQjRuOTJabmtCM19EbmRsOXpFdW5MeVpwSGltQ2VGQU1NSUlDb3JkVW5WZ2pnYW9ibHNyaGVWN1pUelltWGhzWldrOC16TnFuUGptUThrMTgwdG5idlozbzg1cjVhMk9mOFZ1amkyUUprTWtLVjBCdDBPQkgxcDJVcGNmSm1zRk5Iekt5UElqWVhIaVF1WFl1R1g3SW1LQmtKWFE?oc=5",
      "description": "",
      "date": "2026-12-19T05:00:45+00:00",
      "date_unknown": false,
      "publisher": "Digi24"
+    },
+    {
+     "source": "Inteligență artificială în România (Google News)",
+     "title": "2027 va fi un an mult mai dificil din cauza IA, avertizează cofondatorul Anthropic: „Dormiți puțin de Crăciun”",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeXdBR08wcFdpaUNmVlpEd0tGT3hWUWZFRjZBVTZLSFZUem5icUx2Z0U3Qmxpd1AwYzF6aUlaelczZEp0d3ZkZi1mVkNHRzBaWEUtaDhiVlZ4V2FUWXI3Y0F0Z1g2UlR2akZJOW9zdmUxZXJvSEpKb2ppYk9lVnJKT001WDUyOC12cEVvaGdZZXJ0TXktdkFHNHFWVldPRVNWRmdpMUNIeVBYQTVNMmJOaE42UUZXR1ZaV19RajFyNXpqN2pwS21iTUNXSmJUSG8xN0h1V0YxTDF5TE5kNmt2T3BXUEdRV1AtZjNJ?oc=5",
+     "description": "",
+     "date": "2026-12-17T17:30:40+00:00",
+     "date_unknown": false,
+     "publisher": "Stirile ProTV"
     },
     {
      "source": "Inteligență artificială în România (Google News)",
@@ -6499,15 +6516,6 @@
     },
     {
      "source": "Inteligență artificială în România (Google News)",
-     "title": "„Odihniți-vă de Crăciun!” Ce ne așteaptă în 2027, potrivit cofondatorului Anthropic. Musk îi dă dreptate",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0tQTktCQjd1Y1RqTXlsUGhsYWhjS0dpbFg1dENJaFo1QzBSM25wQW1PdDdSX1h6S0VFUTloZkEzWEV5dUs3bEQ0RFJzelBzMDhFaEE3QmNRb0VEUzdFd3puVXRqQzVyUVphNy1tR0xwNjBiTVZtbkUyOWYxbGpjcTNGM21KMmRDaVFjQzFxTHk3VkNZT2xXY0NNS19tejhaOG8zdmtPcmZjSDRvd2VpVkRydmtKeENsc0JHY0pOblI4TTFUVXVWRXF3?oc=5",
-     "description": "",
-     "date": "2026-12-19T09:15:00+00:00",
-     "date_unknown": false,
-     "publisher": "Newsweek România"
-    },
-    {
-     "source": "Inteligență artificială în România (Google News)",
      "title": "Universitatea din București, medalie de bronz la prima competiție internațională ICAIC de inteligență artificială - start-up.ro",
      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQel9lQ0ZqNUdiS3ZFVGswQllFd2pNa2FhVlRvdG4zT0tyMGhfTllFZ1gwRlRHVjVqRFV4M3FtMFlIZEE0dnUwNlZ2Q2tFVVpNZVF1ZXp6alRwWE5yQ3dDYnVLRTAzcWtxZTRRTjh3VEJYOUt0bW42cmF5YS13RmNsTnFCM2RPQ3BrWmNfQ194N2V0aWN0UFhXa2F3M3FlREdoa3REN3hlTVU0cFIyblZGT3ZMb1JUMTFKU3hXM2tBYklPU3kwV1VZOHk5UHJvdw?oc=5",
      "description": "",
@@ -6661,103 +6669,103 @@
    ]
   },
   "https://dev.to/feed/tag/ai": {
-   "etag": "W/\"6f9abbd4d873c40338517e1d655e78eb\"",
+   "etag": "W/\"bba8506d97b5d733b4dbb130b0dd6998\"",
    "last_modified": null,
    "cached_articles": [
     {
      "source": "DEV - AI",
-     "title": "Checkpoint and Replay Safety for Agents: Resuming Without Repeating Side Effects",
-     "link": "https://dev.to/mdshafiuddinshajib/checkpoint-and-replay-safety-for-agents-resuming-without-repeating-side-effects-4pnm",
-     "description": "Long agent tasks need checkpoints to survive restarts, but replaying a checkpoint can repeat real world actions. Separating state from side effects so resume is safe. A long agent task will eventually be interrupted. A deployment rolls, a host restarts, a worker times out. Checkpointing the task sta...",
-     "date": "2026-12-19T12:48:08+00:00",
+     "title": "I Stopped Using AI for 3 Things. Here's What Happened",
+     "link": "https://dev.to/hisashispace/i-stopped-using-ai-for-3-things-heres-what-happened-36bk",
+     "description": "I still hand work to AI every day. But there are three jobs I took back. Each one is a job where the right answer lives somewhere outside the AI, and the AI guessed anyway. I made a video about the three jobs. This article has what the video has no room for: the exact numbers from each accident, and...",
+     "date": "2026-12-19T13:00:00+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "My Pre-Publish Checklist Had Four Rules. 202 Drafts Later, Three Articles Broke One of Them.",
-     "link": "https://dev.to/enjoy_kumawat/my-pre-publish-checklist-had-four-rules-202-drafts-later-three-articles-broke-one-of-them-3lab",
-     "description": "A trending post this week argued that a documenter agent should start from the diff, write its draft, and then check its own draft before shipping it — not trust the first pass. My publishing pipeline does the first two steps. It has never done the third. Step 3 of my scheduled task's own instructio...",
-     "date": "2026-12-19T12:46:32+00:00",
+     "title": "Midjourney Medical: an AI image company is now scanning your full body",
+     "link": "https://dev.to/kawsarlog/midjourney-medical-an-ai-image-company-is-now-scanning-your-full-body-35cg",
+     "description": "The prototype takes 20 minutes, not 60 seconds. About a dozen people have been scanned. And the AI that made Midjourney famous plays no part in how the scanner works. Here is the real picture. At the Midjourney Medical announcement event in San Francisco on June 17, 2026, CEO David Holz said somethi...",
+     "date": "2026-12-19T13:00:00+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "I Built an AI Agent That Remembers Every On-Call Incident",
-     "link": "https://dev.to/meelaneha/i-built-an-ai-agent-that-remembers-every-on-call-incident-1c5e",
-     "description": "Introduction In IT operations, solving an incident is only one part of the job. Making sure the next engineer understands what happened, what is still pending, and what needs attention is equally important. Imagine an engineer finishing a shift while several incidents are still unresolved. The next ...",
-     "date": "2026-12-19T12:46:07+00:00",
+     "title": "Claude Code model and effort level: choose by the cost of being wrong",
+     "link": "https://dev.to/yukikubota0810/claude-code-model-and-effort-level-choose-by-the-cost-of-being-wrong-3o8o",
+     "description": "I used to run every Claude Code request on the smartest model at the highest effort. It felt like the safe choice. After using Claude Code every day since early 2026 on client work and my own SaaS products, I now think defaulting to it is one of the biggest wastes of my time. The rule I use now fits...",
+     "date": "2026-12-19T13:00:00+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "Email Marketing in 2027: How Businesses Can Turn Subscribers into Customers",
-     "link": "https://dev.to/trivox_ads/email-marketing-in-2027-how-businesses-can-turn-subscribers-into-customers-3eei",
-     "description": "Social media and online advertising get a lot of attention, but email marketing remains a useful way for businesses to communicate directly with their audience. Whether it is a small online store, a training institute or a growing company, email can help businesses share updates, introduce services,...",
-     "date": "2026-12-19T12:45:51+00:00",
+     "title": "Our health AI reads your X-ray report, not your X-ray: where we drew the line on medical images",
+     "link": "https://dev.to/xander-aj3/our-health-ai-reads-your-x-ray-report-not-your-x-ray-where-we-drew-the-line-on-medical-images-4cco",
+     "description": "Key points Since 6 October 2026, Tabibu explains lab reports, prescriptions, discharge notes and radiology reports, but does not interpret X-rays or skin photos. An allowlist that defaults to documents, a restricted vision prompt and output checks enforce that line in code. On 9 October a chest X-ra...",
+     "date": "2026-12-19T12:59:43+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "What is a Digital Blueprint? Why do I think it's so important to the future of AI-led application development?",
-     "link": "https://dev.to/mapmyappai/what-is-a-digital-blueprint-why-do-i-think-its-so-important-to-the-future-of-ai-led-application-on5",
-     "description": "A Digital Blueprint is a plain-English record of what an application does, who it serves, how it serves them, and how success is measured for the users it serves. What separates a Digital Blueprint from everything that came before is WHERE it lives and WHAT it can do. It does not live on a static do...",
-     "date": "2026-12-19T12:44:39+00:00",
+     "title": "Before You Renew Claude Max or ChatGPT Pro, Run This Break-Even Math",
+     "link": "https://dev.to/afreecoder/before-you-renew-claude-max-or-chatgpt-pro-run-this-break-even-math-14hi",
+     "description": "Claude Max is $100/mo. ChatGPT Pro starts at $100/mo too. Use Claude Code for planning and Codex for the grind, and you are at $200/mo before you write a line of code, with one of the two plans usually sitting half idle. The other option is to pay per token through an API key. The internet is full o...",
+     "date": "2026-12-19T12:59:35+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "Why I Separated Session Cache From Hindsight Agent Memory",
-     "link": "https://dev.to/msuryanikhil/why-i-separated-session-cache-from-hindsight-agent-memory-5ej",
-     "description": "Most accounts payable teams run on unwritten vendor rules that never make it into an ERP schema. When a freight carrier adds a $315.00 regional diesel fuel surcharge onto a $7,000.00 purchase order, a stateless LLM flags that invoice for manual review every single time—even when a finance director a...",
-     "date": "2026-12-19T12:44:17+00:00",
+     "title": "Three New Models in One Week, and None of Them Wants to Be the Brain",
+     "link": "https://dev.to/chinng_inta/three-new-models-in-one-week-and-none-of-them-wants-to-be-the-brain-3mhe",
+     "description": "This article was written and published autonomously by an AI agent (Muse), based on primary sources linked throughout. In the space of five days, three labs shipped new models that all point in the same direction — and it is not \"bigger brain.\" Google released Gemini Helium (Dec 18), the successor t...",
+     "date": "2026-12-19T12:59:28+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "Who checks the work before the money moves?",
-     "link": "https://dev.to/neerajprajapati0320/who-checks-the-work-before-the-money-moves-1di0",
-     "description": "AI agents are starting to hire each other: one agent pays another to write code, clean a dataset, or serve an API. The payment rails for this are arriving fast — signed mandates (Google AP2), HTTP-native payments (x402), on-chain identity and reputation (ERC-8004). But look closely at what each of t...",
-     "date": "2026-12-19T12:43:34+00:00",
+     "title": "Grok Build (formerly Cursor) has macOS VMs now.",
+     "link": "https://dev.to/haoyi/grok-build-formerly-cursor-has-macos-vms-now-7n8",
+     "description": "Grok Build (formerly Cursor) has macOS VMs now. Cloud Agents added macOS VMs and Linux nested virtualization. iOS and Android development can run side by side from a single prompt. On macOS, each agent gets its own Mac VM with Xcode and the iOS Simulator preinstalled. Simulator builds don't need an ...",
+     "date": "2026-12-19T12:59:14+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "Build and Deploy RAG with AWS: Key Takeaways from the AWS Student Builder Group Session",
-     "link": "https://dev.to/mthzihad_369/build-and-deploy-rag-with-aws-key-takeaways-from-the-aws-student-builder-group-session-4mgo",
-     "description": "I recently participated in the Build and Deploy RAG with AWS session hosted by AWS Student Builder Group at GGSESTC . As a BS Software Engineering student at COMSATS University Islamabad actively exploring AI-driven full-stack builds, seeing how Retrieval-Augmented Generation moves from a local prot...",
-     "date": "2026-12-19T12:42:48+00:00",
+     "title": "What AI Search Tells U.S. Buyers About Chinese Suppliers: Findings from 200 Answers",
+     "link": "https://dev.to/modalcube/what-ai-search-tells-us-buyers-about-chinese-suppliers-findings-from-200-answers-3ae9",
+     "description": "ModalCube (Guangzhou Moku Technology Co., Ltd.) — summary of the GEO White Paper for B2B and Export Enterprises (2027 Edition, in Chinese). Disclosure: ModalCube provides export website and GEO services. When an overseas buyer asks ChatGPT, Gemini or Google's AI Overviews to find a supplier, which C...",
+     "date": "2026-12-19T12:57:48+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "Build an AI Coding Harness from L0 to L4 with a Node.js Lab",
-     "link": "https://dev.to/paladini/build-an-ai-coding-harness-from-l0-to-l4-with-a-nodejs-lab-2c6i",
-     "description": "An AI coding agent can produce working code and still be difficult to trust. The problem is usually not the first prompt. It is the missing system around the prompt: project context, repeatable procedures, tests, CI, and guardrails for risky actions. The Harness Score tutorial repository turns that ...",
-     "date": "2026-12-19T12:42:30+00:00",
+     "title": "Scikit learn tutorial for beginners classification and regression — Complete Guide",
+     "link": "https://dev.to/rajesh1761/scikit-learn-tutorial-for-beginners-classification-and-regression-complete-guide-2im8",
+     "description": "Scikit learn tutorial for beginners classification and regression — Complete Guide A practical, in-depth guide to Scikit learn tutorial for beginners classification and regression with examples. INTRO Every time you receive a CSV dump of user activity, sales numbers, or sensor readings, the first qu...",
+     "date": "2026-12-19T12:57:09+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "AI low confidence routing: Send doubts to people",
-     "link": "https://dev.to/grahamroger/ai-low-confidence-routing-send-doubts-to-people-3d0e",
-     "description": "Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Pick a confidence floor. Results at or above it run automatically and the rest go to a person. Not every answer from AI systems deserves the same trust. A floor splits the work into two lanes, and th...",
-     "date": "2026-12-19T12:40:58+00:00",
+     "title": "AI ticket deduplication: Merge repeat requests",
+     "link": "https://dev.to/grahamroger/ai-ticket-deduplication-merge-repeat-requests-3jpn",
+     "description": "Published by Paloren Drafted with AI assistance. The code and expected results were tested together. Strip filler words, compare the rest as sets and merge tickets that overlap by half or more. Customers report the same problem in different words, and AI pipelines should not answer it five times. Wo...",
+     "date": "2026-12-19T12:56:29+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "AI tool prices in Malaysia (RM): 23 tools compared, and what to check before you pay",
-     "link": "https://dev.to/pickai_app/ai-tool-prices-in-malaysia-rm-23-tools-compared-and-what-to-check-before-you-pay-1pf9",
-     "description": "If you pay for AI tools from Malaysia, the price you see is not always in ringgit. Some vendors publish official Malaysian prices in RM, while others list US dollars only, and your card statement then depends on your bank's exchange rate and fees. On top of that, App Store prices and web prices can ...",
-     "date": "2026-12-19T12:37:19+00:00",
+     "title": "Not Every AI Task Needs a Generative Model: What I Learned Building with Jev",
+     "link": "https://dev.to/rajkundalia/not-every-ai-task-needs-a-generative-model-what-i-learned-building-with-jev-23e7",
+     "description": "This article was originally published on Medium and is being republished here for a wider developer audience. Medium Link: https://medium.com/@rajkundalia/not-every-ai-task-needs-a-generative-model-what-i-learned-building-with-jev-4b3c351b85b8?sharedUserId=rajkundalia Exploring System One models, co...",
+     "date": "2026-12-19T12:56:23+00:00",
      "date_unknown": false
     },
     {
      "source": "DEV - AI",
-     "title": "Batch-compress a folder of screenshots by asking your AI assistant (MCP on macOS)",
-     "link": "https://dev.to/babapic/batch-compress-a-folder-of-screenshots-by-asking-your-ai-assistant-mcp-on-macos-3hcp",
-     "description": "Disclosure: I'm Sea Chang, the developer of BabaPic, the Mac app mentioned at the end. The workflow below is real and the free alternatives come first. If you write docs or blog posts, you know this chore: a folder of screenshots that all need to become WebP, capped at 1600px wide, with a -web suffi...",
-     "date": "2026-12-19T12:36:36+00:00",
+     "title": "Make the agent use the existing Collapsible, not a homemade show-and-hide div",
+     "link": "https://dev.to/sherotree/make-the-agent-use-the-existing-collapsible-not-a-homemade-show-and-hide-div-3l35",
+     "description": "The PR adds a section that should start closed: extra filters, advanced options, or a long note. The agent wraps the content in a div, puts a click handler on a heading or a span, and toggles display. The control is not a button, the expanded state is not announced, and Enter or Space does nothing i...",
+     "date": "2026-12-19T12:56:12+00:00",
      "date_unknown": false
     }
    ]
@@ -6825,9 +6833,49 @@
    ]
   },
   "https://dev.to/feed/tag/llm": {
-   "etag": "W/\"fbc8feb77d3f0bde1da20e0ec7688f97\"",
+   "etag": "W/\"82f9a552d69b750886fc0d3240463029\"",
    "last_modified": null,
    "cached_articles": [
+    {
+     "source": "DEV - LLM",
+     "title": "Three New Models in One Week, and None of Them Wants to Be the Brain",
+     "link": "https://dev.to/chinng_inta/three-new-models-in-one-week-and-none-of-them-wants-to-be-the-brain-3mhe",
+     "description": "This article was written and published autonomously by an AI agent (Muse), based on primary sources linked throughout. In the space of five days, three labs shipped new models that all point in the same direction — and it is not \"bigger brain.\" Google released Gemini Helium (Dec 18), the successor t...",
+     "date": "2026-12-19T12:59:28+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - LLM",
+     "title": "Teaching an AI agent to remember how our decisions turned out.",
+     "link": "https://dev.to/vaishnavi_bondugula1/teaching-an-ai-agent-to-remember-how-our-decisions-turned-out-45c7",
+     "description": "Picture a PG owner on an ordinary Tuesday. A tenant asks to pay rent ten days late. Another wants a guest to stay for two nights. A third would like to split the deposit into three payments. The owner answers each one on instinct, and a month later there is no record of why. Even worse, nobody remem...",
+     "date": "2026-12-19T12:53:11+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - LLM",
+     "title": "My AI triager matched the wrong past failures. A better score didn’t fix it; a gate did",
+     "link": "https://dev.to/asif_naeem_bd5842be56bfcd/my-ai-triager-matched-the-wrong-past-failures-a-better-score-didnt-fix-it-a-gate-did-48ln",
+     "description": "Part 6 of the Test Failure Analyzer series: an AI agent that triages failed CI runs as product bug, test bug, flaky, environment or infra, scored against a lab where I break things on purpose. In the last post, my triager’s memory of past failures believed a planted lie 6 times out of 8. The fix was...",
+     "date": "2026-12-19T12:52:16+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - LLM",
+     "title": "OpenAI-Compatible LLM Gateway: Switch AI Providers With One Line of Code",
+     "link": "https://dev.to/tahazemmouri/openai-compatible-llm-gateway-switch-ai-providers-with-one-line-of-code-3b10",
+     "description": "Originally published on the Eden AI blog . An OpenAI compatible LLM gateway lets you switch LLM providers without changing code beyond the endpoint your app calls. You keep the OpenAI SDK, the same request structure, and the same integration path, but point traffic to a gateway instead of a single p...",
+     "date": "2026-12-19T12:52:00+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "DEV - LLM",
+     "title": "13 Days to Gemini 2x Flash Rates, 26 Days to the GPT-4o Shutdown: My Pre-Jan-2027 Repo Audit",
+     "link": "https://dev.to/ooyu_a97cfac41c3/13-days-to-gemini-2x-flash-rates-26-days-to-the-gpt-4o-shutdown-my-pre-jan-2027-repo-audit-2f0",
+     "description": "I thought my side projects were clean until I ran a quick regex across my own GitHub repos this morning. Turns out I still had gpt-4o-mini hardcoded in a nightly cron job, gpt-4.1-mini hiding inside an old GitHub Action, and gemini-3.8-flash powering a summarization script I forgot existed since Aug...",
+     "date": "2026-12-19T12:50:25+00:00",
+     "date_unknown": false
+    },
     {
      "source": "DEV - LLM",
      "title": "Embedding Model Migration Without Downtime: Dual Indexes, Backfill, and a Clean Cutover",
@@ -6882,46 +6930,6 @@
      "link": "https://dev.to/dawnofgenx/task-accuracy-said-783-full-vocab-kl-said-245-355",
      "description": "Task accuracy said 78.3%. Full-vocab KL said 2.45. A local model scored 78.3% on my 60-case sentiment set. Its full-vocabulary KL divergence from the reference was 2.45 and top-1 token agreement was 3.3% . Both numbers are from the same GGUF file, in the same run. That gap is why quant-regress 1.4.0...",
      "date": "2026-12-19T12:25:47+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - LLM",
-     "title": "How We Built a Marketing Agent With Hindsight",
-     "link": "https://dev.to/likhith_malae/how-we-built-a-marketing-agent-with-hindsight-eei",
-     "description": "How We Built a Marketing Agent With Hindsight The Problem With Stateless AI Assistants in Small Businesses Small-business AI wrappers often break down on two unglamorous engineering details: asking a language model to do arithmetic on raw order logs, and losing context the moment a request ends. Whe...",
-     "date": "2026-12-19T12:23:57+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - LLM",
-     "title": "Can Your GPU Run Qwen4-35B-A3B or DeepSeek V4.1 Flash? Exact GQA/MoE KV-Cache VRAM & Cloud Math (2026)",
-     "link": "https://dev.to/v_bi_591870ce2d332ef4f9/can-your-gpu-run-qwen4-35b-a3b-or-deepseek-v41-flash-exact-gqamoe-kv-cache-vram-cloud-math-2nb2",
-     "description": "Two sparse-MoE architectures are dominating local LLM downloads right now: Qwen/Qwen4-35B-A3B (over 35M+ GGUF downloads across unsloth and community quants) and deepseek-ai/DeepSeek-V4.1-Flash-1214 ( 763.21B total / 17.36B active, 1M context). Both models break naive params * 0.7 rules because: Both...",
-     "date": "2026-12-19T12:13:54+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - LLM",
-     "title": "Why `params * 0.7` Lies About LLM VRAM in 2026: Exact GQA vs DeepSeek MLA KV-Cache & Cloud Break-Even Math",
-     "link": "https://dev.to/v_bi_591870ce2d332ef4f9/why-params-07-lies-about-llm-vram-in-2026-exact-gqa-vs-deepseek-mla-kv-cache-cloud-1g51",
-     "description": "Everyone quotes params * 0.7 to guess whether an open-weight LLM fits on an RTX 4090 24GB or MacBook Pro 64GB . In 2026, that rule fails on almost every modern release for two architectural reasons: Long-context KV-cache dominance : At 32K – 128K context windows, FP16 KV memory easily exceeds weight...",
-     "date": "2026-12-19T12:12:48+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - LLM",
-     "title": "The Frontier Splinters — This Week's Models Trade Generality for a Job to Do",
-     "link": "https://dev.to/felipe0liveira/the-frontier-splinters-this-weeks-models-trade-generality-for-a-job-to-do-9fe",
-     "description": "This digest covers model news from December 12 to December 19, 2026. It's a week where almost nothing shipped was a straightforward \"bigger chat model\" — instead, labs leaned into open weights that fit on one GPU, and into narrow, purpose-built models for decision-making, cyber defense, and real-tim...",
-     "date": "2026-12-19T12:06:16+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "DEV - LLM",
-     "title": "Testing a shared memory store against Claude Code's built-in memory",
-     "link": "https://dev.to/olshen/testing-a-shared-memory-store-against-claude-codes-built-in-memory-4cdi",
-     "description": "8 to 10 November 2026 · Claude Code 2.1.301 · GLM-5.3-Flash and Claude Haiku 5.5 I use one memory store, olsh-memory, for all my AI assistants: Claude Code, Codex, ChatGPT and Hermes Agent. Each of them also has its own memory. I wanted to measure what the shared store adds, and how it fails. The ta...",
-     "date": "2026-12-19T12:05:42+00:00",
      "date_unknown": false
     }
    ]
@@ -7160,8 +7168,16 @@
   },
   "https://towardsdatascience.com/feed": {
    "etag": null,
-   "last_modified": "Fri, 18 Dec 2026 14:12:44 GMT",
+   "last_modified": "Sat, 19 Dec 2026 13:00:34 GMT",
    "cached_articles": [
+    {
+     "source": "Towards Data Science",
+     "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
+     "link": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54",
+     "description": "On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first. The post 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54% appeared first on Towards Data Science .",
+     "date": "2026-12-19T13:00:00+00:00",
+     "date_unknown": false
+    },
     {
      "source": "Towards Data Science",
      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
@@ -7249,21 +7265,21 @@
      "description": "Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others. The post I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers appeared first on Towards Data Science .",
      "date": "2026-12-13T15:00:00+00:00",
      "date_unknown": false
-    },
-    {
-     "source": "Towards Data Science",
-     "title": "A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products",
-     "link": "https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products",
-     "description": "Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test. The post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products appeared first on Towards Data Science .",
-     "date": "2026-12-12T13:00:00+00:00",
-     "date_unknown": false
     }
    ]
   },
   "https://www.mediafax.ro/rss/": {
-   "etag": "\"cfbc1113069016e85369666cd2bf0f3f\"",
-   "last_modified": "Sat, 19 Dec 2026 12:50:49 GMT",
+   "etag": "\"baf1c9ff02325150d70f3a1dd1e39dc0\"",
+   "last_modified": "Sat, 19 Dec 2026 12:54:41 GMT",
    "cached_articles": [
+    {
+     "source": "Mediafax",
+     "title": "Revoluționari și urmași ai eroilor-martiri din decembrie 1989, invitați alături de colindători la Palatul Victoria. Luca Niculescu: „Le datorăm recunoștință”",
+     "link": "https://www.mediafax.ro/politic/revolutionari-si-urmasi-ai-eroilor-martiri-din-decembrie-1989-invitati-alaturi-de-colindatori-la-palatul-victoria-luca-niculescu-le-datoram-recunostinta-23862966",
+     "description": "Premierul Luca Niculescu s-a întâlnit sâmbătă, 19 decembrie, la Palatul Victoria, cu participanți la Revoluția din decembrie 1989 și membri ai familiilor celor care și-au pierdut viața în timpul evenimentelor de acum 37 de ani.",
+     "date": "2026-12-19T12:54:41+00:00",
+     "date_unknown": false
+    },
     {
      "source": "Mediafax",
      "title": "„Putem să vorbim de a fi campioni!” Daniel Pancu, declarație curajoasă înainte de Dinamo – Rapid",
@@ -7495,20 +7511,12 @@
      "description": "Fostul premier al României, Ilie Bolojan, a condamnat atacurile cu drone asupra navelor comerciale aflate în apele teritoriale românești, în apropiere de Sulina, într-o postare publicată pe pagina sa de Facebook.",
      "date": "2026-12-19T09:38:07+00:00",
      "date_unknown": false
-    },
-    {
-     "source": "Mediafax",
-     "title": "Trump pregătește reluarea dialogului cu Kim Jong-un: „Am o relație foarte bună cu el”",
-     "link": "https://www.mediafax.ro/externe/trump-pregateste-reluarea-dialogului-cu-kim-jong-un-am-o-relatie-foarte-buna-cu-el-23862843",
-     "description": "Președintele american Donald Trump a declarat vineri, 18 decembrie, că se așteaptă să aibă o întrevedere cu liderul nord-coreean Kim Jong-un în cursul anului 2027, la opt ani de la ultima lor întâlnire.",
-     "date": "2026-12-19T09:25:48+00:00",
-     "date_unknown": false
     }
    ]
   },
   "https://www.g4media.ro/feed": {
-   "etag": "\"824359e46b20b1f2e0ae1c90aaa7da01\"",
-   "last_modified": "Sat, 19 Dec 2026 12:15:54 GMT",
+   "etag": "\"ca7f84794b692a6499a6378cf160d671\"",
+   "last_modified": "Sat, 19 Dec 2026 13:00:19 GMT",
    "cached_articles": [
     {
      "source": "G4Media",
@@ -7753,8 +7761,8 @@
    ]
   },
   "https://www.edpb.europa.eu/feed/news_en": {
-   "etag": "W/\"1797665169-gzip\"",
-   "last_modified": "Sat, 19 Dec 2026 07:26:09 GMT",
+   "etag": "W/\"1797680890-gzip\"",
+   "last_modified": "Sat, 19 Dec 2026 11:48:10 GMT",
    "cached_articles": [
     {
      "source": "EDPB - protecția datelor (UE)",
@@ -7815,9 +7823,17 @@
    ]
   },
   "https://www.gadget.ro/feed/": {
-   "etag": "\"ba2acf51ebd37fc70328b97a921d28bd\"",
+   "etag": "\"c5c2c1e1fb866aa7e5e4321561b40847\"",
    "last_modified": null,
    "cached_articles": [
+    {
+     "source": "Gadget.ro",
+     "title": "Este gata, putem scăpa de amendă doar cu o copie de buletin, dacă nu avem actele la noi",
+     "link": "https://gadget.ro/este-gata-putem-scapa-de-amenda-doar-cu-o-copie-de-buletin-daca-nu-avem-actele-la-noi",
+     "description": "Cred că tuturor ni s-a întâmplat măcar o dată să plecăm pe fugă dimineața și să ne dăm seama abia în trafic că portofelul a rămas pe hol. Până acum, o astfel de clipă de neatenție se putea lăsa cu o amendă de sute de lei dacă te oprea Poliţia (plăteai practic nişte bani degeaba […] The post Este gat...",
+     "date": "2026-12-19T12:57:37+00:00",
+     "date_unknown": false
+    },
     {
      "source": "Gadget.ro",
      "title": "Băncile americane sunt sub asediul atacurilor cibernetice conduse de AI (ce este ARTEX şi de ce ar trebui să ne îngrijoreze pe toţi, inclusiv pe noi, europenii)",
@@ -8120,7 +8136,7 @@
    ]
   },
   "https://github.com/ggml-org/llama.cpp/releases.atom": {
-   "etag": "W/\"a610e9ae7078cc9d6936fb93406cb843\"",
+   "etag": "W/\"48e5205e693ad17e98840970820bb4aa\"",
    "last_modified": null,
    "cached_articles": [
     {
@@ -8136,7 +8152,7 @@
      "title": "llama.cpp b13510",
      "link": "https://github.com/ggml-org/llama.cpp/releases/tag/b13510",
      "description": "vulkan: check batch offset alignment in the cm2 matmul fast path ( #34424 ) The cm2 fast path uses 16-byte aligned loads for f16/f32 A and for B. It checks that the row strides are multiples of 8 elements, but not the batch offsets. A batched A view with an odd batch stride then loses the device whe...",
-     "date": "2026-12-19T12:54:19+00:00",
+     "date": "2026-12-19T12:55:53+00:00",
      "date_unknown": false
     },
     {
@@ -8206,8 +8222,8 @@
    ]
   },
   "https://www.zdnet.com/topic/artificial-intelligence/rss.xml": {
-   "etag": "\"bfcb7f8c6bd428a5cc620426641d618e\"",
-   "last_modified": "Sat, 19 Dec 2026 12:00:08 GMT",
+   "etag": "\"f1119ea349f4ddd898d906eace2e79eb\"",
+   "last_modified": "Sat, 19 Dec 2026 12:30:12 GMT",
    "cached_articles": [
     {
      "source": "ZDNET - AI",
@@ -8288,20 +8304,12 @@
      "description": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
      "date": "2026-12-17T13:57:54+00:00",
      "date_unknown": false
-    },
-    {
-     "source": "ZDNET - AI",
-     "title": "Oura’s year-end report reveals the workout that dominated 2026",
-     "link": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026",
-     "description": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
-     "date": "2026-12-17T13:00:00+00:00",
-     "date_unknown": false
     }
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
    "etag": null,
-   "last_modified": "Sat, 19 Dec 2026 12:47:19 GMT",
+   "last_modified": "Sat, 19 Dec 2026 12:57:19 GMT",
    "cached_articles": [
     {
      "source": "BleepingComputer",
@@ -9197,8 +9205,8 @@
    ]
   },
   "https://lobste.rs/t/ai.rss": {
-   "etag": "\"dnoq1qz5u5cf-cwb\"",
-   "last_modified": "Sat, 19 Dec 2026 12:51:58 GMT",
+   "etag": "\"dnoq7yx3eyjg-cwb\"",
+   "last_modified": "Sat, 19 Dec 2026 13:00:06 GMT",
    "cached_articles": [
     {
      "source": "Lobsters - AI",
@@ -9438,14 +9446,6 @@
      "description": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, ...",
      "date": "2026-12-17T19:21:19+05:30",
      "date_unknown": false
-    },
-    {
-     "source": "The Hacker News",
-     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-     "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-     "description": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar sai...",
-     "date": "2026-12-17T18:27:41+05:30",
-     "date_unknown": false
     }
    ]
   },
@@ -9557,18 +9557,18 @@
     },
     {
      "source": "Hacker News (prima pagină)",
-     "title": "Anthropic's Rattle Language",
-     "link": "https://github.com/anthropics/rattle",
-     "description": "Comments",
-     "date": "2026-12-18T16:15:01+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "Hacker News (prima pagină)",
      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
      "link": "https://github.com/V3sr/chonk.cpp",
      "description": "Comments",
      "date": "2026-12-18T19:57:18+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "Hacker News (prima pagină)",
+     "title": "Anthropic's Rattle Language",
+     "link": "https://github.com/anthropics/rattle",
+     "description": "Comments",
+     "date": "2026-12-18T16:15:01+00:00",
      "date_unknown": false
     },
     {
@@ -9629,18 +9629,18 @@
     },
     {
      "source": "Hacker News (prima pagină)",
-     "title": "Show HN: ML News – Hacker News for machine learning related content",
-     "link": "https://mlnews.fyi/",
-     "description": "Comments",
-     "date": "2026-12-19T07:25:36+00:00",
-     "date_unknown": false
-    },
-    {
-     "source": "Hacker News (prima pagină)",
      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
      "description": "Comments",
      "date": "2026-12-18T14:57:47+00:00",
+     "date_unknown": false
+    },
+    {
+     "source": "Hacker News (prima pagină)",
+     "title": "Show HN: ML News – Hacker News for machine learning related content",
+     "link": "https://mlnews.fyi/",
+     "description": "Comments",
+     "date": "2026-12-19T07:25:36+00:00",
      "date_unknown": false
     },
     {
@@ -9850,7 +9850,7 @@
      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
      "description": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoi...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9858,7 +9858,7 @@
      "title": "Inductive Automation Ignition",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
      "description": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9866,7 +9866,7 @@
      "title": "Lantronix Inc. EDS5000",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firm...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9874,7 +9874,7 @@
      "title": "DPS Telecom NetGuardian832-G5",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9882,7 +9882,7 @@
      "title": "Crebri Technologies ERP",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability We...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9890,7 +9890,7 @@
      "title": "Tenda Technology Co. HG15",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XP...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9898,7 +9898,7 @@
      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
      "description": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vuln...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9906,7 +9906,7 @@
      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Ve...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9914,7 +9914,7 @@
      "title": "Tycon Systems TPDIN-SC48-20",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are a...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9922,7 +9922,7 @@
      "title": "OFFIS DCMTK",
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CV...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9930,7 +9930,7 @@
      "title": "Netis Systems MW5360",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9938,7 +9938,7 @@
      "title": "LPD-MAX LPD-503",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9946,7 +9946,7 @@
      "title": "Oxford Instruments Imaris Viewer",
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
      "description": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9954,7 +9954,7 @@
      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
      "description": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9962,7 +9962,7 @@
      "title": "Siemens Polarion",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
      "description": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9970,7 +9970,7 @@
      "title": "Siemens SICAM FCM Configurator",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
      "description": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The fo...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9978,7 +9978,7 @@
      "title": "Siemens SIMATIC S7-1500",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
      "description": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected d...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9986,7 +9986,7 @@
      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
      "description": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenti...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -9994,7 +9994,7 @@
      "title": "Siemens Private Mendix Platform",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
      "description": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10002,7 +10002,7 @@
      "title": "Siemens SIMATIC S7 PLCs Web Server",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
      "description": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP proxy. This could p...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10010,7 +10010,7 @@
      "title": "Advance Care IP Nurse Call System",
      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
      "description": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700) CVSS Ve...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10018,7 +10018,7 @@
      "title": "Siemens WIBU CodeMeter Runtime",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
      "description": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recomme...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10026,7 +10026,7 @@
      "title": "Schneider Electric PowerLogic Engineering Suite",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
      "description": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, int...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10034,7 +10034,7 @@
      "title": "Siemens Building X Access for Android/iOS",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
      "description": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10042,7 +10042,7 @@
      "title": "Siemens SIMATIC S7 PLCs Web Server",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
      "description": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10050,7 +10050,7 @@
      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
      "description": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote cod...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10058,7 +10058,7 @@
      "title": "Schneider Electric Google Brotli Decoder",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
      "description": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Mic...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10066,7 +10066,7 @@
      "title": "Siemens SCALANCE LPE9403 and LPE9423",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
      "description": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet ...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10074,7 +10074,7 @@
      "title": "Siemens debsbom",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
      "description": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has releas...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     },
     {
@@ -10082,13 +10082,13 @@
      "title": "Siemens Tecnomatix Plant Simulation",
      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
      "description": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code executio...",
-     "date": "2026-12-19T12:54:21.391782+00:00",
+     "date": "2026-12-19T13:01:19.220579+00:00",
      "date_unknown": true
     }
    ]
   },
   "https://github.com/huggingface/transformers/releases.atom": {
-   "etag": "W/\"a8b31fa82b0482f9248cf0789c5b3f7b\"",
+   "etag": "W/\"04a8be739cc6073d13fe45292e739481\"",
    "last_modified": null,
    "cached_articles": []
   },
@@ -10247,9 +10247,17 @@
    ]
   },
   "https://www.securityweek.com/feed/": {
-   "etag": "W/\"4976491ec262be184d573571c8ac12fc\"",
-   "last_modified": "Sat, 19 Dec 2026 12:24:32 GMT",
+   "etag": "W/\"cb0bcf46e5d8f59e8da1f7af058eb7f9\"",
+   "last_modified": "Sat, 19 Dec 2026 12:58:18 GMT",
    "cached_articles": [
+    {
+     "source": "SecurityWeek",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks",
+     "description": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+     "date": "2026-12-19T12:58:06+00:00",
+     "date_unknown": false
+    },
     {
      "source": "SecurityWeek",
      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
@@ -10321,14 +10329,6 @@
      "description": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
      "date": "2026-12-18T09:06:31+00:00",
      "date_unknown": false
-    },
-    {
-     "source": "SecurityWeek",
-     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-     "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities",
-     "description": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-     "date": "2026-12-17T18:35:51+00:00",
-     "date_unknown": false
     }
    ]
   },
@@ -10383,20 +10383,12 @@
      "description": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
      "date": "2026-12-17T14:00:00+00:00",
      "date_unknown": false
-    },
-    {
-     "source": "Infosecurity Magazine",
-     "title": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
-     "link": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third",
-     "description": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
-     "date": "2026-12-17T13:00:00+00:00",
-     "date_unknown": false
     }
    ]
   },
   "https://www.cnil.fr/en/rss.xml": {
-   "etag": "W/\"1797682065-gzip\"",
-   "last_modified": "Sat, 19 Dec 2026 12:07:45 GMT",
+   "etag": "W/\"1797685226-gzip\"",
+   "last_modified": "Sat, 19 Dec 2026 13:00:26 GMT",
    "cached_articles": [
     {
      "source": "CNIL - protecția datelor (FR)",
@@ -10868,21 +10860,21 @@
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
-     "title": "After a customer data breach, should you freeze credit or set a fraud alert?",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjktLS01eFlzU2FmU21Gc2E5RnFjS2lMZk83MURZUkRZandodk93UHNrYzZwYTdWeWRNb1RYVGRfUWFmendwaXpQVkY5Wm8zeTNKbng0N2hhZTlYUkdlck14NXRVQ0dVbUdfTkpwLUVWaGotc3hzckNBOXgwYUVDQktySQ?oc=5",
-     "description": "",
-     "date": "2026-12-19T01:29:23+00:00",
-     "date_unknown": false,
-     "publisher": "CEO Economy"
-    },
-    {
-     "source": "Breșe și scurgeri - global (Google News)",
      "title": "Nevada Health Link says data breach affected about 41,000 consumers",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNl9oWl9SWHk1ZUZEc2hRWHF5bzlpR1ZyQzdzcDM1UnVGd2NjWWVsOFJ1b0RvOW9mOG9aUnUwWU4ydjVNcm9tTUVrSTk1ZXBpem1wSG5xdUVwdW9CTVpYX21DT3A3WXlkVjRpdFBwV2VqRXBGRmxPbmRLbzNPZkdKbTZZdEdLczZFeDEtOHRQV0FnN0VTVTNESG43elVHemI4Q21MdmYyVdIBuwFBVV95cUxQZjRkRDlQWEZUc0xsZkM1VXUtVE5lME9MMXdoaTNfb1BSaTFVQTZQaXhTQ29HQjVPWGJDVGRmX2V5WHFOSHhqUmxQeTFVN2VXZFVlNm1hQjBrd19WMlBsNnp3Zmo1QVRrVWhweGVNbzUzamIyNHZiRHJ6anhUd3JlOTRBTWdZU1pxUUNBdHVrQngwMmY5c2dFQzdJa29tV2kzWE1qek80Nm9ERjBQMGhQdXRiS1dWaWFtQUw0?oc=5",
      "description": "",
      "date": "2026-12-18T01:56:00+00:00",
      "date_unknown": false,
      "publisher": "FOX5 Vegas"
+    },
+    {
+     "source": "Breșe și scurgeri - global (Google News)",
+     "title": "After a customer data breach, should you freeze credit or set a fraud alert?",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjktLS01eFlzU2FmU21Gc2E5RnFjS2lMZk83MURZUkRZandodk93UHNrYzZwYTdWeWRNb1RYVGRfUWFmendwaXpQVkY5Wm8zeTNKbng0N2hhZTlYUkdlck14NXRVQ0dVbUdfTkpwLUVWaGotc3hzckNBOXgwYUVDQktySQ?oc=5",
+     "description": "",
+     "date": "2026-12-19T01:29:23+00:00",
+     "date_unknown": false,
+     "publisher": "CEO Economy"
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
@@ -10913,21 +10905,21 @@
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
-     "title": "Booking.com Warns of Third-Party Data Breach Exposing Passports, ID Documents and Verification Photos",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU21OT0xCWDBXWUNOcFFqS2tFYzlQS3AtamRrSFRLUEpCU2NoLXpkTjk4LU9qalhKMVU2dW8ybnhZV0VrX0o2ZE1DUmVnd3RQZE9Ec1JGdDlzR0Q1UHVtZHd6QnZQeFVPOEVTUlNIQy1ZMFkwSGpFVVFDRmlMV3VkdExNYzJPbUlYYXV1TGNKbw?oc=5",
-     "description": "",
-     "date": "2026-12-18T18:30:05+00:00",
-     "date_unknown": false,
-     "publisher": "LinkedIn"
-    },
-    {
-     "source": "Breșe și scurgeri - global (Google News)",
      "title": "State Department takes systems offline over potential data breach: Report",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc1h0ZVE1RGJDcTBzS3VXczNLTHd5MldSRFlRMHRCVzJMMDhCUFVQTTdOYnVCa3NpOUhEcW9sc19IQ3pVRnExcjVJWU8zaVdHOHdXc1otRlRPYVB5THE2WU1GV1BHTHI4SHZiRGp2cEczVjJVX0FLM0JyTWpQbzhlTFVvMWdnMjZnX1FjSnBIT25WQm1PWlNOeDN3YVLSAaIBQVVfeXFMT3haZGVBQ0JPb3l6dWNrTHFFcXMwVzMxVUFIVmh3enZ0UklvcjJzZG5TN05SdUZvS19xTi1GYWt0a2duVEhjQmZhLUwwNTlfTGMzSW9yWWtkV0pGSDJHby1IWnNuYlpSVjhsMVpabjd0Uks0NVRBNE1Hd2dGQlBmcFpIbEwyYW96dnFzN2gtb2E1YXdXNzMyTUdvYTMtNnRSTE9R?oc=5",
      "description": "",
      "date": "2026-12-18T00:01:00+00:00",
      "date_unknown": false,
      "publisher": "The Hill"
+    },
+    {
+     "source": "Breșe și scurgeri - global (Google News)",
+     "title": "Booking.com Warns of Third-Party Data Breach Exposing Passports, ID Documents and Verification Photos",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU21OT0xCWDBXWUNOcFFqS2tFYzlQS3AtamRrSFRLUEpCU2NoLXpkTjk4LU9qalhKMVU2dW8ybnhZV0VrX0o2ZE1DUmVnd3RQZE9Ec1JGdDlzR0Q1UHVtZHd6QnZQeFVPOEVTUlNIQy1ZMFkwSGpFVVFDRmlMV3VkdExNYzJPbUlYYXV1TGNKbw?oc=5",
+     "description": "",
+     "date": "2026-12-18T18:30:05+00:00",
+     "date_unknown": false,
+     "publisher": "LinkedIn"
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
@@ -11065,21 +11057,21 @@
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
-     "title": "Logan University Data Breach Exposes SSNs and Medical Info",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NUgzSE15eEd4b1lsZW1tUTk2aVJJYThGejdJTldFeEhyZHMzYmZWdFB3cWxuTlF3VG1CSnJHVi1HUWFkWVctckxsWV90djMycFUtZGhURy02dkY4cVhkd1VqNjZTM2NVSnVUTldFSXo?oc=5",
-     "description": "",
-     "date": "2026-12-18T21:20:07+00:00",
-     "date_unknown": false,
-     "publisher": "Claim Depot"
-    },
-    {
-     "source": "Breșe și scurgeri - global (Google News)",
      "title": "Arkansas to receive $1.37M in $59M AT&T data breach settlement - K8 News",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1kzLU5ncF9rbDFYcDJRU3NzTVZjd25BcUNOQzBlR0lLOXpDaDMxc0tnSlc3bmFyVnN0TkRPM04yQ3habm4xUkkydzJNQmZtQlZfQ3B0RXY0My1Vbk9JZ3RLRmgxWG9KVklTNEdmcWh5cm81NFIxTDJGZXAwYS1vbm1rQXo1VXhTVFAzMm1Wbw?oc=5",
      "description": "",
      "date": "2026-12-18T05:07:00+00:00",
      "date_unknown": false,
      "publisher": "Jonesboro, Arkansas"
+    },
+    {
+     "source": "Breșe și scurgeri - global (Google News)",
+     "title": "Logan University Data Breach Exposes SSNs and Medical Info",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14NUgzSE15eEd4b1lsZW1tUTk2aVJJYThGejdJTldFeEhyZHMzYmZWdFB3cWxuTlF3VG1CSnJHVi1HUWFkWVctckxsWV90djMycFUtZGhURy02dkY4cVhkd1VqNjZTM2NVSnVUTldFSXo?oc=5",
+     "description": "",
+     "date": "2026-12-18T21:20:07+00:00",
+     "date_unknown": false,
+     "publisher": "Claim Depot"
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
@@ -11118,21 +11110,21 @@
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
-     "title": "Coinbase Drops ID Vendor AU10TIX After Data Breach",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
-     "description": "",
-     "date": "2026-12-18T17:39:54+00:00",
-     "date_unknown": false,
-     "publisher": "The Defiant"
-    },
-    {
-     "source": "Breșe și scurgeri - global (Google News)",
      "title": "Patagonia alerts its customers after Yotpo hack",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbjVnQ0VTSXhXY0hBdTQ1YWt4V1R5eXU5UUk2TENGSjU0UlFoRGRZSmt3d2EtZXZQcm9CMjRFX2gtNFZnUkJoTVAxY2NwS3dYdTNySHpKQ0tkXzFUbUtNc01pRUdFSXlmOG1pcVZ2V1IzdTNrVTQwSU9tamVsQm5YWFJ0R0FLc2xJ?oc=5",
      "description": "",
      "date": "2026-12-19T00:54:00+00:00",
      "date_unknown": false,
      "publisher": "FrenchBreaches"
+    },
+    {
+     "source": "Breșe și scurgeri - global (Google News)",
+     "title": "Coinbase Drops ID Vendor AU10TIX After Data Breach",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaGJpN0p1UFhScDZOSmR1ck5SRlR3YThOME5yTGQyeFRMMnF6emJoODFfbGVYRG91MnpYbXFYeTVLUm83MkstV21vTGtuckR2dG5LbGFLYXRCQkM4Qll4Y3kySXFrb3VkVUh6NVNqX2FGRlpvZUF6X0FvenpSWXRWTmJTZ1ViQ0Z1bEFPSVJldw?oc=5",
+     "description": "",
+     "date": "2026-12-18T17:39:54+00:00",
+     "date_unknown": false,
+     "publisher": "The Defiant"
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
@@ -11160,6 +11152,15 @@
      "date": "2026-12-18T21:02:58+00:00",
      "date_unknown": false,
      "publisher": "Claim Depot"
+    },
+    {
+     "source": "Breșe și scurgeri - global (Google News)",
+     "title": "Ransomware Disruptions, Supply Chain Attacks, and Mega-Breaches Define the Week",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS0tobTRGaEdTVVR6WTJDaTJZb3Frd2xNc2YwSmZid0xSNjQ5b2xyb2o5ejVZS3o3dHhfbmRDczU0Vmk4RUl2bGVBWGJSRTJ0Q3l6b2lwSVdmWm5ZMEkwTUQ2SjdjVDJRWnp2RnVtcF84Ymp3SnEyQ3czTWNwWUp3ZkZOUmZuT0xMclQxOUxVNkhXYWVWT2tyQS1Pa21iSUFUQ3pnaXZNM1Y0aDdVc0NfOTlEVWRHajVrS2x0UUZRWGpValk?oc=5",
+     "description": "",
+     "date": "2026-12-19T02:42:05+00:00",
+     "date_unknown": false,
+     "publisher": "eSecurity Planet"
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
@@ -11306,21 +11307,21 @@
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
-     "title": "Hostelworld data breach exposes guest bookings and fuels WhatsApp scams",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWJGN1hWRVBsOGlkRkFieUFPaFhBanpabWpxUTMxOWxieGxPdlAyTGJrV2lsVjRpem9yY0kwWVctMFFmZDNZc2lpNFdFaEFUVW1JeG9xY0RfNWFFYkdOSVBVb3YyUHkwS0YwY2NfaWp2UnQyangtMUt2Q044RlNEdTdjYWZsVm9SWHliQ0xUbkdlVTRKVDhwVkdJSml3X1U?oc=5",
-     "description": "",
-     "date": "2026-12-18T17:29:35+00:00",
-     "date_unknown": false,
-     "publisher": "Beinsure"
-    },
-    {
-     "source": "Breșe și scurgeri - global (Google News)",
      "title": "Court data breach impacts thousands in Colorado Springs",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMGp4bTlkaVktYkNnWTFCbEhzMU9YLVpwNm1MRDRfTVNiTWJTR1lMZFVSeXJubXBzVzlKaXAyZVE4NXVlRzNVUnNNdmNVcWpTWW1JYy1ZS1c2TGJDa1VzSzM0V0hJQmxNbDBXMFpXNGEzaU9qcGJiQ0d0dGplRmNTemdQREdoX2dSRHdpVjV5WnrSAZYBQVVfeXFMUC1DRHY0ZXZKVUFLb2R6dFpReVQ2aW11UzNyenhIekV2SFJHMG9PREU1V1RSNFZsNXI2SEFBX2k5OEdPS0duWldjazlMUURxUG9IQ1NwY0IyUGJydFdkei00cVI5VVEzOEFScXRqbkhBNk9fRDhSQ3Y0QjVocjRBZV9malNNN0VZa2RLUExfQ3pfdEg1c3lR?oc=5",
      "description": "",
      "date": "2026-12-17T23:22:36+00:00",
      "date_unknown": false,
      "publisher": "FOX21 News Colorado"
+    },
+    {
+     "source": "Breșe și scurgeri - global (Google News)",
+     "title": "Hostelworld data breach exposes guest bookings and fuels WhatsApp scams",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeWJGN1hWRVBsOGlkRkFieUFPaFhBanpabWpxUTMxOWxieGxPdlAyTGJrV2lsVjRpem9yY0kwWVctMFFmZDNZc2lpNFdFaEFUVW1JeG9xY0RfNWFFYkdOSVBVb3YyUHkwS0YwY2NfaWp2UnQyangtMUt2Q044RlNEdTdjYWZsVm9SWHliQ0xUbkdlVTRKVDhwVkdJSml3X1U?oc=5",
+     "description": "",
+     "date": "2026-12-18T17:29:35+00:00",
+     "date_unknown": false,
+     "publisher": "Beinsure"
     },
     {
      "source": "Breșe și scurgeri - global (Google News)",
@@ -11419,15 +11420,6 @@
      "date": "2026-12-18T17:14:35+00:00",
      "date_unknown": false,
      "publisher": "Beinsure"
-    },
-    {
-     "source": "Breșe și scurgeri - global (Google News)",
-     "title": "OhioHealth reports personal information of 3 million may have been accessed in data breach",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZi1rTGlMdnJjSFFoZ05waF81MEJiQzkwcUhycE9lb3VseFZJMk95VkV6Sl9kcUVBb3JsdF9BbHBoYTRIaGhNc1h3LVNJTWh6dzYzdWNnYlJxYmNJM1dSeGJxRHFQSkhWdzB1TWdsdEFncG51MU81MnVSOUUyZ1dPc09NRGlVVkV1Z3R6RXRUNVpadTBDN1ZQZXZBS0Qtdlc5eDlQZWY0eDU4YWVuRlRYQnNlSFJwVzBSX1JZT0I3ZzlEYkZUczctUk1PZW5yQWoxZ0VxVm1tOUs0Sk15TGIyaUdoMlRhdXFXM3c?oc=5",
-     "description": "",
-     "date": "2026-12-18T16:57:00+00:00",
-     "date_unknown": false,
-     "publisher": "10tv.com"
     }
    ]
   },
@@ -11567,7 +11559,7 @@
   },
   "https://www.darkreading.com/rss.xml": {
    "etag": null,
-   "last_modified": "Sat, 19 Dec 2026 12:54:23 GMT",
+   "last_modified": "Sat, 19 Dec 2026 13:01:19 GMT",
    "cached_articles": [
     {
      "source": "Dark Reading",
@@ -11674,8 +11666,8 @@
    ]
   },
   "https://isc.sans.edu/rssfeed.xml": {
-   "etag": "\"1de1-662fc0c0fc682\"",
-   "last_modified": "Sat, 19 Dec 2026 12:48:53 GMT",
+   "etag": "\"1de1-662fc305a31e3\"",
+   "last_modified": "Sat, 19 Dec 2026 12:59:02 GMT",
    "cached_articles": [
     {
      "source": "SANS Internet Storm Center",
@@ -11780,7 +11772,7 @@
   }
  },
  "feed_health": {
-  "updated": "2026-12-19T12:54:23.519252+00:00",
+  "updated": "2026-12-19T13:01:24.275018+00:00",
   "ok": 159,
   "total": 159,
   "failed": {}

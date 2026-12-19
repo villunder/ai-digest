@@ -310,7 +310,29 @@ def _entry_link(item):
 # DESCĂRCARE & PARSARE
 # ==========================================
 
+def candidate_urls(source):
+    """URL principal + rezerve (feed alternativ oficial al aceluiași autor, apoi Google News „site:”)."""
+    return [source["url"]] + list(source.get("fallbacks", []))
+
+
 def fetch_single_feed(source, http_cache):
+    """Încearcă URL-ul principal, apoi rezervele, în ordine. Prima care răspunde bine câștigă;
+    dacă toate eșuează, se întoarce cache-ul vechi (comportamentul de până acum)."""
+    cands = candidate_urls(source)
+    result = []
+    for i, u in enumerate(cands):
+        src = {**source, "url": u, "gnews": bool(source.get("gnews")) or u.startswith("https://news.google.com/rss/")}
+        result = _fetch_single_url(src, http_cache)
+        h = FEED_HEALTH.get(source["name"], {})
+        if h.get("ok"):
+            if i > 0:
+                h["status"] = f"{h.get('status', '')} via rezervă #{i}"
+                h["fallback"] = i
+            return result
+    return result
+
+
+def _fetch_single_url(source, http_cache):
     headers = {"User-Agent": f"Mozilla/5.0 (compatible; AIDigest/{VERSION})",
                "Accept": "application/atom+xml, application/rss+xml, application/xml, text/xml, */*"}
     entry = http_cache.get(source["url"], {})
@@ -335,6 +357,8 @@ def fetch_single_feed(source, http_cache):
         now_utc = datetime.datetime.now(datetime.timezone.utc)
         threshold = now_utc - datetime.timedelta(hours=lookback_for(source["name"]))
         items = root.findall(".//item") or root.findall(f".//{ATOM}entry")
+        if not items and entry.get("cached_articles"):
+            raise ValueError("feed gol (răspuns trunchiat?); păstrăm articolele din cache")
         articles = []
         for item in items:
             title_n = first_not_none(item.find("title"), item.find(f"{ATOM}title"))
@@ -616,7 +640,7 @@ def fetch_and_filter():
     for n, st in sorted(failed.items()):
         print(f"    - {n}: {st}")
 
-    valid = {s["url"] for s in SOURCES}
+    valid = {u for s in SOURCES for u in candidate_urls(s)}
     cache["first_seen"] = first_seen
     cache["http_cache"] = {k: v for k, v in http_cache.items() if k in valid}
     cache["feed_health"] = {"updated": now_utc.isoformat(), "ok": ok, "total": len(SOURCES), "failed": failed}

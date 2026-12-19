@@ -48,9 +48,9 @@ SOURCES = [
     {"name": "Thorsten Ball", "url": "https://registerspill.thorstenball.com/feed", "priority": 75, "hint": "tips", "filter": True, "long": True},
     {"name": "Hamel Husain", "url": "https://hamel.dev/index.xml", "priority": 75, "hint": "tips", "long": True},
     {"name": "Eugene Yan", "url": "https://eugeneyan.com/rss/", "priority": 65, "hint": "tips", "filter": True, "long": True},
-    {"name": "Addy Osmani", "url": "https://addyo.substack.com/feed", "priority": 75, "hint": "tips", "filter": True, "long": True},
+    {"name": "Addy Osmani", "url": "https://addyo.substack.com/feed", "priority": 75, "hint": "tips", "filter": True, "long": True, "fallbacks": ["https://addyosmani.com/rss.xml", "https://news.google.com/rss/search?q=site:addyo.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Martin Fowler", "url": "https://martinfowler.com/feed.atom", "priority": 75, "filter": True, "long": True},
-    {"name": "Kent Beck", "url": "https://tidyfirst.substack.com/feed", "priority": 65, "filter": True, "long": True},
+    {"name": "Kent Beck", "url": "https://tidyfirst.substack.com/feed", "priority": 65, "filter": True, "long": True, "fallbacks": ["https://news.google.com/rss/search?q=site:tidyfirst.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Vicki Boykis", "url": "https://vickiboykis.com/index.xml", "priority": 60, "filter": True, "long": True},
     {"name": "Andrej Karpathy", "url": "https://karpathy.bearblog.dev/feed/", "priority": 90, "long": True},
     {"name": "Sebastian Raschka", "url": "https://magazine.sebastianraschka.com/feed", "priority": 85, "long": True},
@@ -61,12 +61,12 @@ SOURCES = [
     # ============ NEWSLETTERE & ANALIZĂ ============
     {"name": "Latent Space", "url": "https://www.latent.space/feed", "priority": 80, "long": True},
     {"name": "Interconnects (Nathan Lambert)", "url": "https://www.interconnects.ai/feed", "priority": 80, "long": True},
-    {"name": "Import AI", "url": "https://importai.substack.com/feed", "priority": 75, "long": True},
-    {"name": "Zvi Mowshowitz", "url": "https://thezvi.substack.com/feed", "priority": 70, "long": True},
+    {"name": "Import AI", "url": "https://importai.substack.com/feed", "priority": 75, "long": True, "fallbacks": ["https://jack-clark.net/feed/", "https://news.google.com/rss/search?q=site:importai.substack.com&hl=en&gl=US&ceid=US:en"]},
+    {"name": "Zvi Mowshowitz", "url": "https://thezvi.substack.com/feed", "priority": 70, "long": True, "fallbacks": ["https://thezvi.wordpress.com/feed/", "https://news.google.com/rss/search?q=site:thezvi.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Understanding AI", "url": "https://www.understandingai.org/feed", "priority": 75, "long": True},
     {"name": "Exponential View", "url": "https://www.exponentialview.co/feed", "priority": 65, "filter": True, "long": True},
     {"name": "AI Snake Oil", "url": "https://www.aisnakeoil.com/feed", "priority": 70, "long": True},
-    {"name": "Gary Marcus", "url": "https://garymarcus.substack.com/feed", "priority": 55, "long": True},
+    {"name": "Gary Marcus", "url": "https://garymarcus.substack.com/feed", "priority": 55, "long": True, "fallbacks": ["https://news.google.com/rss/search?q=site:garymarcus.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Dwarkesh Podcast", "url": "https://www.dwarkesh.com/feed", "priority": 70, "long": True},
     {"name": "TLDR AI", "url": "https://tldr.tech/api/rss/ai", "priority": 70},
     {"name": "Last Week in AI", "url": "https://lastweekin.ai/feed", "priority": 65, "long": True},
@@ -85,7 +85,7 @@ SOURCES = [
     {"name": "BAIR (Berkeley)", "url": "https://bair.berkeley.edu/blog/feed.xml", "priority": 60, "long": True},
     {"name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "priority": 82, "hint": "tools"},
     {"name": "Mistral AI", "url": "https://mistral.ai/rss.xml", "priority": 70, "long": True},
-    {"name": "Nature - Machine Learning", "url": "https://www.nature.com/subjects/machine-learning.rss", "priority": 60, "long": True},
+    {"name": "Nature - Machine Learning", "url": "https://www.nature.com/subjects/machine-learning.rss", "priority": 60, "long": True, "fallbacks": ["https://www.nature.com/natmachintell.rss", "https://news.google.com/rss/search?q=site:nature.com/subjects/machine-learning&hl=en&gl=US&ceid=US:en"]},
 
     # ============ PLATFORME & INFRASTRUCTURĂ ============
     {"name": "AWS Machine Learning Blog", "url": "https://aws.amazon.com/blogs/machine-learning/feed/", "priority": 65},
@@ -137,7 +137,7 @@ SOURCES = [
     {"name": "Epoch AI", "url": "https://epoch.ai/atom.xml", "priority": 60, "long": True},
     {"name": "Platformer", "url": "https://www.platformer.news/rss/", "priority": 55, "filter": True, "long": True},
     {"name": "Politico Europe - Tech", "url": "https://www.politico.eu/section/technology/feed/", "priority": 55, "filter": True},
-    {"name": "EU AI Act Newsletter", "url": "https://artificialintelligenceact.substack.com/feed", "priority": 65, "long": True},
+    {"name": "EU AI Act Newsletter", "url": "https://artificialintelligenceact.substack.com/feed", "priority": 65, "long": True, "fallbacks": ["https://artificialintelligenceact.eu/feed/", "https://news.google.com/rss/search?q=site:artificialintelligenceact.substack.com&hl=en&gl=US&ceid=US:en"]},
     {"name": "Comisia Europeană - strategie digitală", "url": "https://digital-strategy.ec.europa.eu/en/rss.xml", "priority": 65, "filter": True, "long": True},
 
     # ============ ROMÂNIA (filtrate pe termeni AI în română) ============

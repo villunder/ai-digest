@@ -195,6 +195,64 @@ class ClusterAndExportTest(unittest.TestCase):
             self.assertEqual([f for f in os.listdir(os.path.join(td, "o")) if f.endswith(".tmp")], [])
 
 
+class FallbackTest(unittest.TestCase):
+    XML = (b"<rss><channel><item><title>Hello world post</title><link>https://example.com/p</link>"
+           b"<pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate></item></channel></rss>")
+
+    def _run(self, src, responses):
+        calls = []
+
+        def fake(url, headers, timeout):
+            calls.append(url)
+            r = responses[url]
+            if isinstance(r, Exception):
+                raise r
+            return r, None, None, 200
+        orig = d._fetch
+        d._fetch = fake
+        d.FEED_HEALTH.clear()
+        try:
+            arts = d.fetch_single_feed(src, {})
+        finally:
+            d._fetch = orig
+        return arts, calls
+
+    def test_fallback_used_when_primary_blocked(self):
+        import urllib.error
+        src = {"name": "S", "url": "https://a.example/feed", "priority": 50, "fallbacks": ["https://b.example/feed"]}
+        arts, calls = self._run(src, {"https://a.example/feed": urllib.error.HTTPError("u", 403, "Forbidden", {}, None),
+                                       "https://b.example/feed": self.XML})
+        self.assertEqual(len(arts), 1)
+        self.assertEqual(calls[0], "https://a.example/feed")
+        self.assertTrue(d.FEED_HEALTH["S"]["ok"])
+        self.assertEqual(d.FEED_HEALTH["S"]["fallback"], 1)
+
+    def test_google_news_fallback_cleans_title(self):
+        gn = "https://news.google.com/rss/search?q=site:x.com"
+        xml = self.XML.replace(b"Hello world post", b"Hello world post - Publisher X")
+        src = {"name": "S2", "url": "https://a.example/feed", "priority": 50, "fallbacks": [gn]}
+        import urllib.error
+        arts, _ = self._run(src, {"https://a.example/feed": urllib.error.URLError("x"), gn: xml})
+        self.assertEqual(arts[0]["title"], "Hello world post")
+        self.assertEqual(arts[0]["publisher"], "Publisher X")
+
+    def test_all_fail_returns_cache_not_crash(self):
+        import urllib.error
+        src = {"name": "S3", "url": "https://a.example/feed", "priority": 50, "fallbacks": ["https://b.example/feed"]}
+        arts, calls = self._run(src, {"https://a.example/feed": urllib.error.URLError("x"),
+                                       "https://b.example/feed": urllib.error.URLError("y")})
+        self.assertEqual(arts, [])
+        self.assertEqual(len(calls) >= 2, True)
+        self.assertFalse(d.FEED_HEALTH["S3"]["ok"])
+
+    def test_configured_fallbacks_are_safe_and_unique(self):
+        seen = {s["url"] for s in d.SOURCES}
+        for s in d.SOURCES:
+            for u in s.get("fallbacks", []):
+                self.assertTrue(d.is_safe_url(u), s["name"])
+                self.assertNotIn(u, seen - {s["url"]}, s["name"])
+
+
 class HelpersTest(unittest.TestCase):
     def test_ssrf_blocked(self):
         for u in ("http://localhost/x", "http://127.0.0.1/", "http://192.168.1.1/", "file:///etc/passwd", "#"):

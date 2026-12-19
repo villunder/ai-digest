@@ -11,6 +11,8 @@ Câmpuri suplimentare față de ai_sources.py:
            (ransomware.live = revendicare a atacatorilor; HIBP = breșă verificată)
   parse  : "ransomware_live"    -> normalizează titlul „<grup> has just published a new victim : <victimă>”
   filter : "breach"             -> păstrăm doar articolele care conțin termeni de breșă/scurgere
+  fallbacks : [url, ...]        -> rezerve încercate în ordine dacă URL-ul principal eșuează (ex. blocat pe IP-uri de datacenter);
+                                   URL-urile news.google.com sunt tratate automat ca Google News
   gnews  : True                 -> flux Google News: titlul „X - Publisher” se curăță, iar editorul devine „publisher”
   cap    : maxim de articole afișate din sursă
 """
@@ -34,7 +36,7 @@ BREACH_SOURCES = [
     {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "priority": 82, "hint": "breaches", "filter": "breach"},
     {"name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "priority": 78, "hint": "breaches", "filter": "breach"},
     {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "priority": 80, "hint": "breaches", "filter": "breach", "long": True},
-    {"name": "CISA - advisories", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "priority": 75, "hint": "breaches", "filter": "breach"},
+    {"name": "CISA - advisories", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "priority": 75, "hint": "breaches", "filter": "breach", "fallbacks": ["https://news.google.com/rss/search?q=site:cisa.gov&hl=en&gl=US&ceid=US:en"]},
     # --- Jurnalism de securitate (filtrat pe termeni de breșă) ---
     {"name": "SecurityWeek", "url": "https://www.securityweek.com/feed/", "priority": 76, "hint": "breaches", "filter": "breach"},
     {"name": "Dark Reading", "url": "https://www.darkreading.com/rss.xml", "priority": 72, "hint": "breaches", "filter": "breach"},
