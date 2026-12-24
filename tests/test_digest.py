@@ -8,6 +8,8 @@ import ai_digest as d  # noqa: E402
 from ai_sources import SOURCES  # noqa: E402
 
 NOW = datetime.datetime(2026, 12, 19, 12, 0, tzinfo=datetime.timezone.utc)
+# fetch_single_feed compară cu ceasul real: o dată fixă ar face testele să pice după câteva zile.
+RECENT = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=1)).strftime("%a, %d %b %Y %H:%M:%S GMT").encode()
 
 
 def art(source, title, desc="", hours_ago=1):
@@ -131,7 +133,7 @@ class RomanianAndGnewsTest(unittest.TestCase):
 
     def test_gnews_title_is_cleaned_and_deduped_by_title(self):
         xml = (b"<rss><channel><item><title>Un atac mare - Hotnews</title><link>https://news.google.com/rss/articles/x</link>"
-               b"<pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate></item></channel></rss>")
+               b"<pubDate>" + RECENT + b"</pubDate></item></channel></rss>")
         src = {"name": "G", "url": "https://news.google.com/rss/search?q=x", "priority": 40, "gnews": True}
         orig = d._fetch
         d._fetch = lambda *a, **k: (xml, None, None, 200)
@@ -197,7 +199,7 @@ class ClusterAndExportTest(unittest.TestCase):
 
 class FallbackTest(unittest.TestCase):
     XML = (b"<rss><channel><item><title>Hello world post</title><link>https://example.com/p</link>"
-           b"<pubDate>Sat, 19 Dec 2026 11:00:00 GMT</pubDate></item></channel></rss>")
+           b"<pubDate>" + RECENT + b"</pubDate></item></channel></rss>")
 
     def _run(self, src, responses):
         calls = []
